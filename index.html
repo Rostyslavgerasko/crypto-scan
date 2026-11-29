@@ -207,7 +207,7 @@ details.foot > summary { cursor: pointer; }
     const t = $('take'); t.replaceChildren();
     if (!act.length) { t.textContent = 'Зараз немає активних активностей, що відповідають критеріям.'; return; }
     const L = act.slice().sort(byEnd);
-    t.append('Активних — ', mk('b', act.length), ', з них Free — ', mk('b', act.filter(free).length), '. Найближчий дедлайн: ', mk('b', L[0].name), ' — ' + L[0].end_kyiv + '.');
+    t.append('Активних — ', mk('b', act.length), ', з них Free — ', mk('b', act.filter(free).length), '. Найближчий дедлайн: ', mk('b', String(L[0].name).split(':')[0].trim()));
   }
 
   function pickCard(r) {
