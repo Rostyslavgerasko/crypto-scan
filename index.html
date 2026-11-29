@@ -13,12 +13,16 @@
 <meta property="og:title" content="Crypto Scan — активності для заробітку">
 <meta property="og:image" content="https://crypto-scan-ktyl.onrender.com/icons/avatar-512.png">
 <script>try{var t=localStorage.getItem('cs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="preload" href="fonts/manrope.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="fonts/unbounded.woff" as="font" type="font/woff" crossorigin>
 <style>
+@font-face { font-family: "Manrope"; src: url("fonts/manrope.woff") format("woff"); font-weight: 200 800; font-display: swap; }
+@font-face { font-family: "Unbounded"; src: url("fonts/unbounded.woff") format("woff"); font-weight: 200 900; font-display: swap; }
 :root {
   --bg: #faf9f7; --panel: #ffffff; --fg: #1d1d1b; --muted: #6b6a66; --line: #e6e3dd;
   --ok: #1f7a4d; --warn: #a15c00; --bad: #b3261e; --accent: #c4562b;
-  --r: 10px; --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  --serif: Georgia, "Times New Roman", serif;
+  --r: 10px; --sans: "Manrope", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --display: "Unbounded", "Manrope", system-ui, sans-serif;
 }
 html[data-theme="dark"] {
   --bg: #141320; --panel: #1d1b2c; --fg: #ecebf2; --muted: #a3a1b3; --line: #2f2c44;
@@ -35,19 +39,20 @@ html[data-theme="dark"] {
 .theme button { font: inherit; font-size: 13px; border: 0; background: transparent; color: var(--muted); padding: 5px 12px; border-radius: 999px; cursor: pointer; }
 .theme button[aria-pressed="true"] { background: var(--bg); color: var(--fg); box-shadow: 0 0 0 1px var(--line); }
 * { box-sizing: border-box; }
-body { margin: 0; background: var(--bg); color: var(--fg); font: 15px/1.5 var(--sans); }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 15px/1.55 var(--sans); font-variant-numeric: tabular-nums; -webkit-font-smoothing: antialiased; }
 @media (max-width: 560px) { .head { flex-direction: column; } }
 .wrap { max-width: 1180px; margin: 0 auto; padding: 28px 20px 60px; display: flex; flex-direction: column; gap: 32px; }
-h1 { font-family: var(--serif); font-weight: 400; font-size: 30px; margin: 0 0 4px; }
+h1 { font-family: var(--display); font-weight: 500; font-size: 26px; line-height: 1.2; letter-spacing: -.01em; margin: 0 0 6px; }
+@media (max-width: 560px) { h1 { font-size: 21px; } }
 .sub, .hint, .muted { color: var(--muted); }
 .sub { margin: 0; font-size: 13px; }
 .take { margin: 0; font-size: 16px; max-width: 75ch; }
-h2 { font-size: 19px; font-weight: 600; margin: 0 0 4px; }
+h2 { font-family: var(--display); font-size: 18px; font-weight: 500; margin: 0 0 6px; }
 h3 { font-size: 15px; font-weight: 600; margin: 0 0 10px; }
 .hint { font-size: 13px; margin: 0 0 14px; }
 .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
 .card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 16px; }
-.num { font-family: var(--serif); font-size: 32px; font-variant-numeric: tabular-nums; }
+.num { font-family: var(--display); font-weight: 400; font-size: 30px; line-height: 1.15; font-variant-numeric: tabular-nums; }
 .lbl { color: var(--muted); font-size: 13px; }
 .cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
 .picks { display: flex; flex-direction: column; gap: 10px; }
@@ -76,7 +81,7 @@ details.det > summary { cursor: pointer; padding: 12px 14px; }
 .block h4 { margin: 0 0 4px; font-size: 11.5px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; }
 .block p, .block ol { margin: 0 0 4px; font-size: 13.5px; }
 .block ol { padding-left: 1.2em; }
-details.fold > summary { cursor: pointer; font-size: 19px; font-weight: 600; margin-bottom: 10px; }
+details.fold > summary { cursor: pointer; font-family: var(--display); font-size: 17px; font-weight: 500; margin-bottom: 10px; }
 details.foot { font-size: 13px; color: var(--muted); }
 details.foot > summary { cursor: pointer; }
 .err { color: var(--bad); }
