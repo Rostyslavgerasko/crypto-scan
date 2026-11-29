@@ -12,6 +12,7 @@
 <meta name="theme-color" content="#1b1636">
 <meta property="og:title" content="Crypto Scan — активності для заробітку">
 <meta property="og:image" content="https://crypto-scan-ktyl.onrender.com/icons/avatar-512.png">
+<script>try{var t=localStorage.getItem('cs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t;}catch(e){}</script>
 <style>
 :root {
   --bg: #faf9f7; --panel: #ffffff; --fg: #1d1d1b; --muted: #6b6a66; --line: #e6e3dd;
@@ -19,12 +20,23 @@
   --r: 10px; --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --serif: Georgia, "Times New Roman", serif;
 }
-@media (prefers-color-scheme: dark) {
-  :root { --bg: #171716; --panel: #212120; --fg: #ecebe8; --muted: #a09e99; --line: #34332f;
-    --ok: #5cc28e; --warn: #e3a34a; --bad: #f08a80; --accent: #e07a50; }
+html[data-theme="dark"] {
+  --bg: #141320; --panel: #1d1b2c; --fg: #ecebf2; --muted: #a3a1b3; --line: #2f2c44;
+  --ok: #5cc28e; --warn: #e3a34a; --bad: #f08a80; --accent: #ffb43d; color-scheme: dark;
 }
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme="light"]) {
+    --bg: #141320; --panel: #1d1b2c; --fg: #ecebf2; --muted: #a3a1b3; --line: #2f2c44;
+    --ok: #5cc28e; --warn: #e3a34a; --bad: #f08a80; --accent: #ffb43d; color-scheme: dark;
+  }
+}
+.head { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; }
+.theme { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; padding: 3px; background: var(--panel); flex-shrink: 0; }
+.theme button { font: inherit; font-size: 13px; border: 0; background: transparent; color: var(--muted); padding: 5px 12px; border-radius: 999px; cursor: pointer; }
+.theme button[aria-pressed="true"] { background: var(--bg); color: var(--fg); box-shadow: 0 0 0 1px var(--line); }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--fg); font: 15px/1.5 var(--sans); }
+@media (max-width: 560px) { .head { flex-direction: column; } }
 .wrap { max-width: 1180px; margin: 0 auto; padding: 28px 20px 60px; display: flex; flex-direction: column; gap: 32px; }
 h1 { font-family: var(--serif); font-weight: 400; font-size: 30px; margin: 0 0 4px; }
 .sub, .hint, .muted { color: var(--muted); }
@@ -72,9 +84,16 @@ details.foot > summary { cursor: pointer; }
 </head>
 <body>
 <div class="wrap">
-  <header>
+  <header class="head">
+   <div>
     <h1><img src="icons/logo.svg" alt="" width="34" height="34" style="vertical-align:-6px;margin-right:10px;border-radius:8px">Crypto Scan — активності для заробітку</h1>
-    <p class="sub">Binance · Bybit · OKX · Bitget · Gate · MEXC · KuCoin · HTX · BingX · Україна · час київський · <span id="updated">—</span></p>
+    <p class="sub" id="updated">—</p>
+   </div>
+   <div class="theme" role="group" aria-label="Тема">
+    <button type="button" data-t="light" aria-pressed="false">☀︎ Світла</button>
+    <button type="button" data-t="auto" aria-pressed="false">Авто</button>
+    <button type="button" data-t="dark" aria-pressed="false">☾ Темна</button>
+   </div>
   </header>
 
   <p class="take" id="take">Завантаження…</p>
@@ -277,13 +296,26 @@ details.foot > summary { cursor: pointer; }
     LOG.forEach((r) => { const tr = mk('tr'); tr.append(mk('td', r.exchange), mk('td', r.found), mk('td', r.checked, 'nowrap'), mk('td', r.note)); tb.append(tr); });
   }
 
+  (function theme() {
+    const btns = document.querySelectorAll('.theme button');
+    const cur = () => document.documentElement.dataset.theme || 'auto';
+    const paint = () => btns.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.t === cur())));
+    btns.forEach((b) => b.addEventListener('click', () => {
+      const t = b.dataset.t;
+      if (t === 'auto') delete document.documentElement.dataset.theme; else document.documentElement.dataset.theme = t;
+      try { if (t === 'auto') localStorage.removeItem('cs-theme'); else localStorage.setItem('cs-theme', t); } catch (e) {}
+      paint();
+    }));
+    paint();
+  })();
+
   function render() { kpis(); picks(); selects(); table(); cards(); rejected(); log(); }
 
   const get = (u) => fetch(u + '?t=' + Date.now(), { cache: 'no-store' }).then((r) => { if (!r.ok) throw new Error(u + ': ' + r.status); return r.json(); });
   Promise.all([get('data/activities.json'), get('data/scan_log.json').catch(() => []), get('data/meta.json').catch(() => null)])
     .then(([a, l, meta]) => {
       A = Array.isArray(a) ? a : []; LOG = Array.isArray(l) ? l : [];
-      if (meta && meta.updated_kyiv) $('updated').textContent = 'оновлено ' + meta.updated_kyiv;
+      $('updated').textContent = meta && meta.updated_kyiv ? 'Оновлено ' + meta.updated_kyiv + ' (Київ)' : '';
       render();
       setInterval(() => { kpis(); table(); }, 60000);
     })
