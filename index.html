@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crypto Scan — активності для заробітку</title>
+<meta name="robots" content="noindex">
+<style>
+:root {
+  --bg: #faf9f7; --panel: #ffffff; --fg: #1d1d1b; --muted: #6b6a66; --line: #e6e3dd;
+  --ok: #1f7a4d; --warn: #a15c00; --bad: #b3261e; --accent: #c4562b;
+  --r: 10px; --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --serif: Georgia, "Times New Roman", serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #171716; --panel: #212120; --fg: #ecebe8; --muted: #a09e99; --line: #34332f;
+    --ok: #5cc28e; --warn: #e3a34a; --bad: #f08a80; --accent: #e07a50; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 15px/1.5 var(--sans); }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 28px 20px 60px; display: flex; flex-direction: column; gap: 32px; }
+h1 { font-family: var(--serif); font-weight: 400; font-size: 30px; margin: 0 0 4px; }
+.sub, .hint, .muted { color: var(--muted); }
+.sub { margin: 0; font-size: 13px; }
+.take { margin: 0; font-size: 16px; max-width: 75ch; }
+h2 { font-size: 19px; font-weight: 600; margin: 0 0 4px; }
+h3 { font-size: 15px; font-weight: 600; margin: 0 0 10px; }
+.hint { font-size: 13px; margin: 0 0 14px; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 16px; }
+.num { font-family: var(--serif); font-size: 32px; font-variant-numeric: tabular-nums; }
+.lbl { color: var(--muted); font-size: 13px; }
+.cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+.picks { display: flex; flex-direction: column; gap: 10px; }
+.pick { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 12px 14px; }
+.pick-name { font-weight: 600; margin: 0 0 2px; }
+.line { font-size: 13px; margin: 0; }
+.k { color: var(--muted); }
+.filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+select { font: inherit; font-size: 14px; padding: 6px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); color: var(--fg); }
+.tw { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 9px 14px 9px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--muted); font-weight: 600; font-size: 12px; white-space: nowrap; }
+td small { display: block; color: var(--muted); font-size: 12.5px; }
+.nowrap { white-space: nowrap; }
+.ok { color: var(--ok); } .warn { color: var(--warn); } .bad { color: var(--bad); }
+td small.urgent, .urgent { color: var(--bad); }
+.chip { display: inline-block; padding: 1px 9px; border-radius: 999px; border: 1px solid var(--line); font-size: 12.5px; white-space: nowrap; }
+.chip.free { color: var(--ok); border-color: var(--ok); }
+a { color: inherit; text-decoration-color: color-mix(in srgb, currentColor 40%, transparent); text-underline-offset: 2px; }
+a:hover { color: var(--accent); }
+details.det { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); margin-bottom: 8px; }
+details.det > summary { cursor: pointer; padding: 12px 14px; }
+.det-title { font-weight: 600; }
+.det-body { padding: 0 18px 18px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+.block h4 { margin: 0 0 4px; font-size: 11.5px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; }
+.block p, .block ol { margin: 0 0 4px; font-size: 13.5px; }
+.block ol { padding-left: 1.2em; }
+details.fold > summary { cursor: pointer; font-size: 19px; font-weight: 600; margin-bottom: 10px; }
+details.foot { font-size: 13px; color: var(--muted); }
+details.foot > summary { cursor: pointer; }
+.err { color: var(--bad); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Crypto Scan — активності для заробітку</h1>
+    <p class="sub">Binance · Bybit · OKX · Bitget · Gate · MEXC · KuCoin · HTX · BingX · Україна · час київський · <span id="updated">—</span></p>
+  </header>
+
+  <p class="take" id="take">Завантаження…</p>
+
+  <div class="tiles">
+    <div class="card"><div class="num" id="k-active">—</div><div class="lbl">Активних зараз</div></div>
+    <div class="card"><div class="num" id="k-free">—</div><div class="lbl">Free (без вкладень)</div></div>
+    <div class="card"><div class="num" id="k-48">—</div><div class="lbl">Закінчуються за 48 год</div></div>
+    <div class="card"><div class="num" id="k-unc">—</div><div class="lbl">⚠️ Без офіційного джерела</div></div>
+  </div>
+
+  <section>
+    <h2>Найцікавіше зараз</h2>
+    <p class="hint">Лише ✅ підтверджені. Порядок — оцінка «вигода / зусилля», потім дедлайн.</p>
+    <div class="cols">
+      <div><h3>Free — без вкладень</h3><div class="picks" id="top-free"></div></div>
+      <div><h3>Потрібен вхід ($)</h3><div class="picks" id="top-paid"></div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Усі активні</h2>
+    <p class="hint">Від найближчого дедлайну. Назва веде на офіційну сторінку; повні умови — у картках нижче.</p>
+    <div class="filters">
+      <select id="f-budget" aria-label="Вхід"></select>
+      <select id="f-platform" aria-label="Біржа"></select>
+      <select id="f-type" aria-label="Тип"></select>
+      <select id="f-region" aria-label="Україна"></select>
+      <select id="f-status" aria-label="Статус"></select>
+    </div>
+    <div class="tw">
+      <table>
+        <thead><tr><th>Активність</th><th>Біржа</th><th>Дедлайн</th><th>Вхід</th><th>Нагорода</th><th>Україна</th><th>Статус</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>Детальні картки</h2>
+    <p class="hint">Ті самі фільтри. Розгорніть картку: кроки, умови, гроші, ризики.</p>
+    <div id="cards"></div>
+  </section>
+
+  <details class="fold">
+    <summary>Відхилено, завершено або підозріло</summary>
+    <div class="tw"><table>
+      <thead><tr><th>Назва</th><th>Біржа</th><th>Кінець</th><th>Причина</th></tr></thead>
+      <tbody id="rejected"></tbody>
+    </table></div>
+  </details>
+
+  <details class="fold">
+    <summary>Що перевірено під час останнього обходу</summary>
+    <div class="tw"><table>
+      <thead><tr><th>Біржа / напрям</th><th>Знайдено</th><th>Перевірено</th><th>Примітка</th></tr></thead>
+      <tbody id="log"></tbody>
+    </table></div>
+  </details>
+
+  <details class="foot">
+    <summary>Методика, статуси та чекліст безпеки</summary>
+    <ul>
+      <li>✅ — є офіційне першоджерело (анонс біржі чи проєкту). ⚠️ — лише агрегатори або медіа. 🚩 — спрацював червоний прапорець.</li>
+      <li>Вхід — найменший капітал, з яким можна отримати нагороду найдешевшим способом. Для порогу обороту береться ≈ поріг / 2 (купівля + продаж), це оцінка. Капітал зазвичай повертається; реальні витрати — комісії, спред і ціновий ризик.</li>
+      <li>Червоні прапорці: просять seed-фразу чи приватний ключ; вимагають платити за «розблокування» нагороди; домен відрізняється від офіційного; посилання лише в DM чи рекламі; проєкт без команди й документації; необмежений approve на невідомий контракт.</li>
+      <li>Оцінки вигоди — розрахунки або припущення, а не дані з джерела. Це інформація для самостійного рішення, а не інвестиційна порада.</li>
+    </ul>
+  </details>
+</div>
+
+<script>
+(function () {
+  const F = { budget: '', platform: '', type: '', region: '', status: '' };
+  let A = [], LOG = [];
+  const $ = (id) => document.getElementById(id);
+  const mk = (tag, text, cls) => { const e = document.createElement(tag); if (text != null) e.textContent = String(text); if (cls) e.className = cls; return e; };
+  const link = (url, text) => { if (/^https?:\/\//.test(String(url || ''))) { const a = mk('a', text); a.href = url; a.target = '_blank'; a.rel = 'noopener noreferrer'; return a; } return mk('span', text || '—'); };
+  const isOk = (r) => String(r.status || '').startsWith('✅');
+  const live = (r) => r.bucket === 'active' && Date.parse(r.end_utc) > Date.now();
+  const byEnd = (a, b) => Date.parse(a.end_utc) - Date.parse(b.end_utc);
+  const byPick = (a, b) => (Number(b.score) - Number(a.score)) || byEnd(a, b);
+  const emoji = (s) => String(s || '').split(' ')[0];
+  const stCls = (s) => { s = String(s || ''); return s.startsWith('✅') ? 'ok' : s.startsWith('🚩') ? 'bad' : 'warn'; };
+  const free = (r) => r.min_budget_usd === 0;
+  const chip = (r) => mk('span', r.min_budget || '—', 'chip' + (free(r) ? ' free' : ''));
+  const left = (r) => {
+    const ms = Date.parse(r.end_utc) - Date.now();
+    if (!(ms > 0)) return { t: 'завершено', u: false };
+    const h = Math.floor(ms / 3600e3);
+    return h < 48 ? { t: 'лишилось ' + h + ' год', u: true } : { t: 'лишилось ' + Math.floor(h / 24) + ' дн.', u: false };
+  };
+  const filtered = () => A.filter(live).filter((r) =>
+    (!F.budget || r.budget_tier === F.budget) && (!F.platform || r.platform === F.platform) &&
+    (!F.type || r.type === F.type) && (!F.region || r.region === F.region) && (!F.status || r.status === F.status)
+  ).sort(byEnd);
+  const msgRow = (tb, cols, text) => { tb.replaceChildren(); const tr = mk('tr'); const td = mk('td', text); td.colSpan = cols; tr.append(td); tb.append(tr); };
+  const val = (v) => (v == null || v === '') ? 'невідомо' : v;
+
+  function kpis() {
+    const act = A.filter(live), now = Date.now();
+    $('k-active').textContent = act.length;
+    $('k-free').textContent = act.filter(free).length;
+    $('k-48').textContent = act.filter((r) => Date.parse(r.end_utc) - now < 48 * 3600e3).length;
+    $('k-unc').textContent = act.filter((r) => !isOk(r)).length;
+    const t = $('take'); t.replaceChildren();
+    if (!act.length) { t.textContent = 'Зараз немає активних активностей, що відповідають критеріям.'; return; }
+    const L = act.slice().sort(byEnd);
+    t.append('Активних — ', mk('b', act.length), ', з них Free — ', mk('b', act.filter(free).length), '. Найближчий дедлайн: ', mk('b', L[0].name), ' — ' + L[0].end_kyiv + '.');
+  }
+
+  function pickCard(r) {
+    const c = mk('div', null, 'pick');
+    const n = mk('p', null, 'pick-name'); n.append(link(r.source_url, r.name)); c.append(n);
+    const lf = left(r);
+    const m = mk('p', null, 'line muted'); m.append(r.platform + ' · до ' + r.end_kyiv + ' · ', mk('span', lf.t, lf.u ? 'urgent' : '')); c.append(m);
+    const a = mk('p', null, 'line'); a.append(mk('span', 'Що: ', 'k'), r.todo_short || '—'); c.append(a);
+    const w = mk('p', null, 'line'); w.append(mk('span', 'Нагорода: ', 'k'), r.reward_short || '—'); c.append(w);
+    if (!free(r)) c.append(mk('p', r.min_budget, 'line'));
+    return c;
+  }
+  function picks() {
+    const base = A.filter((r) => live(r) && isOk(r)).sort(byPick);
+    [['top-free', base.filter(free), 'Free-активностей з підтвердженням зараз немає.'], ['top-paid', base.filter((r) => !free(r)), 'Немає.']].forEach(([id, list, empty]) => {
+      const el = $(id); el.replaceChildren();
+      if (!list.length) { el.append(mk('p', empty, 'line muted')); return; }
+      list.slice(0, 3).forEach((r) => el.append(pickCard(r)));
+    });
+  }
+
+  function selects() {
+    const conf = [
+      ['f-budget', 'budget_tier', 'Вхід: будь-який', ['Free', 'вхід до $100', 'вхід $100–1,000', 'вхід від $1,000', 'невідомо']],
+      ['f-platform', 'platform', 'Усі біржі'], ['f-type', 'type', 'Усі типи'],
+      ['f-region', 'region', 'Україна: будь-яка'], ['f-status', 'status', 'Усі статуси'],
+    ];
+    conf.forEach(([id, field, label, order]) => {
+      const key = id.slice(2), sel = $(id);
+      const have = [...new Set(A.filter(live).map((r) => r[field]).filter(Boolean))];
+      const vals = order ? order.filter((v) => have.includes(v)) : have.sort();
+      sel.replaceChildren(new Option(label, ''), ...vals.map((v) => new Option(v, v)));
+      sel.value = vals.includes(F[key]) ? F[key] : '';
+      sel.onchange = () => { F[key] = sel.value; table(); cards(); };
+    });
+  }
+
+  function table() {
+    const tb = $('rows'), R = filtered();
+    if (!R.length) { msgRow(tb, 7, 'Нічого не знайдено за цими фільтрами.'); return; }
+    tb.replaceChildren();
+    R.forEach((r) => {
+      const tr = mk('tr');
+      const n = mk('td'); n.append(link(r.source_url, r.name), mk('small', r.todo_short || '')); tr.append(n);
+      const p = mk('td', r.platform); p.append(mk('small', r.type)); tr.append(p);
+      const lf = left(r); const e = mk('td', r.end_kyiv, 'nowrap'); e.append(mk('small', lf.t, lf.u ? 'urgent' : '')); tr.append(e);
+      const b = mk('td'); b.append(chip(r)); tr.append(b);
+      tr.append(mk('td', r.reward_short || '—'), mk('td', r.region), mk('td', emoji(r.status), stCls(r.status)));
+      tb.append(tr);
+    });
+  }
+
+  const block = (title, parts) => { const b = mk('div', null, 'block'); b.append(mk('h4', title)); parts.forEach((p) => b.append(p)); return b; };
+  const kv = (label, v) => { const p = mk('p'); p.append(mk('span', label + ': ', 'k'), String(val(v))); return p; };
+  const txt = (v) => mk('p', val(v));
+  const steps = (s) => { const parts = String(s || '').split(/\s*\d\)\s*/).map((x) => x.trim()).filter(Boolean); if (parts.length < 2) return txt(s); const ol = mk('ol'); parts.forEach((x) => ol.append(mk('li', x))); return ol; };
+
+  function cards() {
+    const el = $('cards'), R = filtered(); el.replaceChildren();
+    if (!R.length) { el.append(mk('p', 'Нічого не знайдено за цими фільтрами.', 'line')); return; }
+    R.forEach((r) => {
+      const d = mk('details', null, 'det');
+      const s = mk('summary'); s.append(mk('span', emoji(r.status) + ' ', stCls(r.status)), mk('span', r.name, 'det-title'), mk('span', ' · ' + r.platform + ' · до ' + r.end_kyiv + ' ', 'muted'), chip(r)); d.append(s);
+      const body = mk('div', null, 'det-body');
+      body.append(block('Що зробити', [steps(r.steps)]));
+      body.append(block('Умови', [txt(r.requirements), kv('Україна', r.region), txt(r.region_note)]));
+      body.append(block('Гроші', [kv('Вхід', r.min_budget), txt(r.budget_note), kv('Пул', r.pool), kv('Оцінка', r.estimate)]));
+      body.append(block('Ризики', [txt(r.risks), kv('Зусилля', r.effort)]));
+      body.append(block('Проєкт', [kv('Токен', r.token), txt(r.about)]));
+      const src = mk('p'); src.append(link(r.source_url, (r.source || 'Джерело') + ' →'));
+      body.append(block('Джерело', [kv('Статус', r.status), kv('Старт', r.start_kyiv), kv('Кінець', r.end_kyiv), kv('Анонс / оновлення', r.updated), src]));
+      d.append(body); el.append(d);
+    });
+  }
+
+  function rejected() {
+    const tb = $('rejected'), R = A.filter((r) => r.bucket !== 'active' || !live(r)).sort((a, b) => byEnd(b, a));
+    if (!R.length) { msgRow(tb, 4, 'Немає.'); return; }
+    tb.replaceChildren();
+    R.forEach((r) => {
+      const tr = mk('tr'); const n = mk('td'); n.append(link(r.source_url, r.name)); tr.append(n);
+      tr.append(mk('td', r.platform), mk('td', r.end_kyiv, 'nowrap'), mk('td', r.bucket === 'active' ? 'Завершено (дедлайн минув).' : r.risks));
+      tb.append(tr);
+    });
+  }
+
+  function log() {
+    const tb = $('log');
+    if (!LOG.length) { msgRow(tb, 4, '—'); return; }
+    tb.replaceChildren();
+    LOG.forEach((r) => { const tr = mk('tr'); tr.append(mk('td', r.exchange), mk('td', r.found), mk('td', r.checked, 'nowrap'), mk('td', r.note)); tb.append(tr); });
+  }
+
+  function render() { kpis(); picks(); selects(); table(); cards(); rejected(); log(); }
+
+  const get = (u) => fetch(u + '?t=' + Date.now(), { cache: 'no-store' }).then((r) => { if (!r.ok) throw new Error(u + ': ' + r.status); return r.json(); });
+  Promise.all([get('data/activities.json'), get('data/scan_log.json').catch(() => []), get('data/meta.json').catch(() => null)])
+    .then(([a, l, meta]) => {
+      A = Array.isArray(a) ? a : []; LOG = Array.isArray(l) ? l : [];
+      if (meta && meta.updated_kyiv) $('updated').textContent = 'оновлено ' + meta.updated_kyiv;
+      render();
+      setInterval(() => { kpis(); table(); }, 60000);
+    })
+    .catch((e) => { $('take').replaceChildren(mk('span', 'Не вдалося завантажити дані: ' + e.message, 'err')); });
+})();
+</script>
+</body>
+</html>
