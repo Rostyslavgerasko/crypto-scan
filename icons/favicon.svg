@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2b2156"/>
+      <stop offset="1" stop-color="#100d1f"/>
+    </linearGradient>
+    <linearGradient id="sw" gradientUnits="userSpaceOnUse" x1="403" y1="171" x2="256" y2="86">
+      <stop offset="0" stop-color="#ffb43d" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#ffb43d" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="340" cy="156" r="70" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffcf5c" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#ffcf5c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect id="plate" width="512" height="512" rx="112" fill="url(#bg)"/>
+  <circle cx="256" cy="256" r="170" fill="none" stroke="#ffb43d" stroke-opacity="0.6" stroke-width="34"/>
+  
+  <path d="M256 256 L256 86 A170 170 0 0 1 403.2 171 Z" fill="url(#sw)"/>
+  <line x1="256" y1="256" x2="403.2" y2="171" stroke="#ffb43d" stroke-width="30" stroke-linecap="round"/>
+  <circle cx="340" cy="156" r="70" fill="url(#glow)"/>
+  <circle cx="340" cy="156" r="52" fill="#ffc94d"/>
+  <circle cx="340" cy="156" r="52IN" fill="none" stroke="#b86e00" stroke-width="52SW"/>
+  <circle cx="256" cy="256" r="30" fill="#ffb43d"/>
+</svg>
