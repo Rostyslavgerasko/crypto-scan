@@ -85,6 +85,15 @@ details.fold > summary { cursor: pointer; font-family: var(--display); font-size
 details.foot { font-size: 13px; color: var(--muted); }
 details.foot > summary { cursor: pointer; }
 .err { color: var(--bad); }
+.quick { margin-top: 10px; border-top: 1px dashed var(--line); padding-top: 10px; }
+.quick-title { font-family: var(--display); font-size: 12.5px; font-weight: 500; color: var(--accent); margin: 0 0 6px; letter-spacing: .02em; }
+.quick ol { margin: 0 0 8px; padding-left: 1.25em; font-size: 13.5px; }
+.quick ol li { margin-bottom: 3px; }
+.btn { display: inline-block; font-weight: 600; font-size: 13.5px; text-decoration: none; padding: 7px 14px; border-radius: 999px; background: var(--accent); color: #1a1406; }
+.btn:hover { color: #1a1406; filter: brightness(1.08); }
+.facts { margin-top: 8px; font-size: 13px; }
+.facts summary { cursor: pointer; color: var(--muted); }
+.facts ul { margin: 6px 0 0; padding-left: 1.2em; }
 </style>
 </head>
 <body>
@@ -210,6 +219,20 @@ details.foot > summary { cursor: pointer; }
     t.append('Активних — ', mk('b', act.length), ', з них Free — ', mk('b', act.filter(free).length), '. Найближчий дедлайн: ', mk('b', String(L[0].name).split(':')[0].trim()));
   }
 
+  function quick(r) {
+    if (!Array.isArray(r.quick_steps) || !r.quick_steps.length) return null;
+    const q = mk('div', null, 'quick');
+    q.append(mk('p', '⚡ Картка на 2 хвилини', 'quick-title'));
+    const ol = mk('ol'); r.quick_steps.forEach((x) => ol.append(mk('li', x))); q.append(ol);
+    if (Array.isArray(r.quiz_facts) && r.quiz_facts.length) {
+      const d = mk('details', null, 'facts'); d.append(mk('summary', 'Підказки до квізу — ключові факти про проєкт'));
+      const ul = mk('ul'); r.quiz_facts.forEach((x) => ul.append(mk('li', x))); d.append(ul); q.append(d);
+    }
+    const url = r.quick_link || r.source_url;
+    if (/^https?:\/\//.test(String(url || ''))) { const a = mk('a', r.quick_label || 'Відкрити кампанію', 'btn'); a.href = url; a.target = '_blank'; a.rel = 'noopener noreferrer'; const p = mk('p'); p.style.margin = '8px 0 0'; p.append(a); q.append(p); }
+    return q;
+  }
+
   function pickCard(r) {
     const c = mk('div', null, 'pick');
     const n = mk('p', null, 'pick-name'); n.append(link(r.source_url, r.name)); c.append(n);
@@ -218,6 +241,7 @@ details.foot > summary { cursor: pointer; }
     const a = mk('p', null, 'line'); a.append(mk('span', 'Що: ', 'k'), r.todo_short || '—'); c.append(a);
     const w = mk('p', null, 'line'); w.append(mk('span', 'Нагорода: ', 'k'), r.reward_short || '—'); c.append(w);
     if (!free(r)) c.append(mk('p', r.min_budget, 'line'));
+    const qc = quick(r); if (qc) c.append(qc);
     return c;
   }
   function picks() {
@@ -272,6 +296,7 @@ details.foot > summary { cursor: pointer; }
       const d = mk('details', null, 'det');
       const s = mk('summary'); s.append(mk('span', emoji(r.status) + ' ', stCls(r.status)), mk('span', r.name, 'det-title'), mk('span', ' · ' + r.platform + ' · до ' + r.end_kyiv + ' ', 'muted'), chip(r)); d.append(s);
       const body = mk('div', null, 'det-body');
+      const qd = quick(r); if (qd) { qd.style.gridColumn = '1 / -1'; qd.style.borderTop = '0'; qd.style.paddingTop = '0'; body.append(qd); }
       body.append(block('Що зробити', [steps(r.steps)]));
       body.append(block('Умови', [txt(r.requirements), kv('Україна', r.region), txt(r.region_note)]));
       body.append(block('Гроші', [kv('Вхід', r.min_budget), txt(r.budget_note), kv('Пул', r.pool), kv('Оцінка', r.estimate)]));

@@ -28,7 +28,16 @@
   "budget_tier": "Free",
   "budget_note": "Щоденні завдання та welcome-бонус — без вкладень. Основні завдання потребують обороту $50–1,200 (кошти лишаються вашими, витрати — лише комісії).",
   "todo_short": "Щоденні та основні завдання в застосунку",
-  "reward_short": "до 100 USDC"
+  "reward_short": "до 100 USDC",
+  "quick_link": "https://www.binance.com/en/support/announcement/detail/00326c1f822a43f1bb6f4ef15b24ade9",
+  "quick_label": "Відкрити анонс → Join Now",
+  "quick_steps": [
+   "Відкрийте анонс і натисніть Join Now (сторінка кампанії відкриється в застосунку Binance)",
+   "Заберіть Welcome Gift — 0.88 USDC за відвідування сторінки",
+   "Щодня виконуйте 1–2 завдання «відкрити сторінку / поділитися» — по 0.05 USDC",
+   "Коли набереться 5 USDC — заберіть поріг у Rewards Hub (до 15.12)"
+  ],
+  "quiz_facts": []
  },
  {
   "id": "bn-spot-s11",
@@ -183,7 +192,16 @@
   "budget_tier": "Free",
   "budget_note": "Perk 4 (інвайти) — без вкладень. Поріг спот-челенджу невідомий.",
   "todo_short": "Торгувати NVDAX або запросити друзів",
-  "reward_short": "частка $11K NVDAX (для всіх)"
+  "reward_short": "частка $11K NVDAX (для всіх)",
+  "quick_link": "https://www.mexc.com/announcements/article/airdrop-17827791539897",
+  "quick_label": "Відкрити анонс MEXC",
+  "quick_steps": [
+   "Відкрийте анонс і перейдіть на сторінку Airdrop+ (Register Now)",
+   "Free-частина — Perk 4: поділіться реферальним посиланням",
+   "Нагороду дають, лише коли запрошений зареєструється й виконає умови",
+   "Без друзів-новачків ця акція для вас фактично недоступна безкоштовно"
+  ],
+  "quiz_facts": []
  },
  {
   "id": "mexc-verity",
@@ -276,7 +294,23 @@
   "budget_tier": "Free",
   "budget_note": "Квіз — без вкладень. Чи вимагають «завдання щодо GAIB» депозиту чи торгівлі — невідомо.",
   "todo_short": "Пройти навчання й квіз",
-  "reward_short": "частка 100K GAIB (FCFS)"
+  "reward_short": "частка 100K GAIB (FCFS)",
+  "quick_link": "https://www.kucoin.com/learn-and-earn",
+  "quick_label": "Відкрити KuCoin Learn & Earn",
+  "quick_steps": [
+   "Увійдіть у KuCoin (KYC обов'язковий)",
+   "Відкрийте Learn & Earn і виберіть GAIB",
+   "Прочитайте матеріал і пройдіть квіз (підказки нижче)",
+   "Виконайте додаткові завдання, якщо вони є на сторінці — нагорода FCFS, краще не відкладати"
+  ],
+  "quiz_facts": [
+   "GAIB = GPU · AI · Blockchain — «економічний шар» для AI-інфраструктури",
+   "Токенізує реальні AI-активи: GPU, робототехніку, енергосистеми для AI",
+   "AID — синтетичний долар; sAID — токен, який отримують за стейкінг AID у ERC-4626 vault-ах",
+   "Ніша — RWA + AI + DeFi (так звана RWAiFi)",
+   "Токен GAIB: управління (governance), стейкінг (stGAIB) і розподіл цінності",
+   "Проєкт залучив $15M інвестицій; сайт — gaib.ai"
+  ]
  },
  {
   "id": "bybit-wsot",
