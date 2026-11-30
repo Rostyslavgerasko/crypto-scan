@@ -1,12 +1,62 @@
 [
-  {"exchange": "Binance", "found": 4, "checked": "29.11.2026 21:45", "note": "New Listing: лише bStocks і TradFi-ф'ючерси. Launchpool, Megadrop та HODLer Airdrops — нових немає. Latest Activities: Bonanza, турніри S11/S12, Alpha CT."},
-  {"exchange": "Bybit", "found": 1, "checked": "29.11.2026 21:45", "note": "Launchpool і Token Splash — немає. WSOT 2026 до 02.12; South Asia Showdown — лише регіональний."},
-  {"exchange": "OKX", "found": 0, "checked": "29.11.2026 21:45", "note": "Jumpstart — немає. Flash Earn NIGHT і ANTHROPIC Trade-to-Earn завершилися 24.11."},
-  {"exchange": "Bitget", "found": 2, "checked": "29.11.2026 21:45", "note": "Launchpool: 0 активних. PoolX: 3 пули (токенізовані акції). CandyBomb: 3 кампанії."},
-  {"exchange": "Gate", "found": 1, "checked": "29.11.2026 21:45", "note": "Launchpool #385 KOR до 04.12. Новіші номери Launchpool та CandyDrop у пошуку не знайдено; потрібна перевірка на сайті Gate."},
-  {"exchange": "MEXC", "found": 2, "checked": "29.11.2026 21:45", "note": "Airdrop+: NVDAX, VERITY. Нових Kickstarter після 06.11 немає. Launchpool не перевірено детально."},
-  {"exchange": "KuCoin", "found": 2, "checked": "29.11.2026 21:45", "note": "GAIB: GemSlot + Learn & Earn. GemPool і Spotlight — нових не знайдено."},
-  {"exchange": "HTX", "found": 1, "checked": "29.11.2026 21:45", "note": "WAN Carnival — лише медіа-джерело (⚠️)."},
-  {"exchange": "BingX", "found": 0, "checked": "29.11.2026 21:45", "note": "Актуальних глобальних кампаній не знайдено; сайт напряму не перевіряли — покрити в наступному запуску."},
-  {"exchange": "DeFi / екосистеми", "found": 0, "checked": "29.11.2026 21:45", "note": "Не охоплено в першому запуску (points, testnet, Galxe/Layer3) — заплановано на наступні запуски."}
+ {
+  "exchange": "Binance",
+  "found": 4,
+  "checked": "30.11.2026 20:40",
+  "note": "Сторінки анонсів (list/48, /93, /128) не прочитано: запит на доступ не підтверджено в автоматичному запуску. Записи збережено з попереднього скану, нових не виявлено пошуком."
+ },
+ {
+  "exchange": "Bybit",
+  "found": 1,
+  "checked": "30.11.2026 20:40",
+  "note": "Сторінку анонсів не прочитано (доступ не підтверджено). WSOT до 02.12 збережено без повторної перевірки."
+ },
+ {
+  "exchange": "OKX",
+  "found": 1,
+  "checked": "30.11.2026 20:40",
+  "note": "Latest events не прочитано; прочитано анонс Hold to Earn USDC (400,000 USDC, до 03.12 01:59) — додано."
+ },
+ {
+  "exchange": "Bitget",
+  "found": 2,
+  "checked": "30.11.2026 20:40",
+  "note": "Support-категорії не прочитано. PoolX і CandyBomb збережено; одна кампанія CandyBomb (≈30.11 18:00) мала завершитися."
+ },
+ {
+  "exchange": "Gate",
+  "found": 1,
+  "checked": "30.11.2026 20:40",
+  "note": "Прочитано лише New Spot Listings: є Launchpool infiniFi (INFI) від 17.11 — умови й дедлайн не перевірено (статтю не прочитано), у список не додано. KOR #385 збережено."
+ },
+ {
+  "exchange": "MEXC",
+  "found": 2,
+  "checked": "30.11.2026 20:40",
+  "note": "Airdrop+ і Kickstarter: нових анонсів 26–30.11 немає. VERITY підтверджено (до 05.12 10:00). Сторінку Launchpool прочитано частково."
+ },
+ {
+  "exchange": "KuCoin",
+  "found": 2,
+  "checked": "30.11.2026 20:40",
+  "note": "Анонси й Learn & Earn не прочитано (доступ не підтверджено). GAIB збережено."
+ },
+ {
+  "exchange": "HTX",
+  "found": 1,
+  "checked": "30.11.2026 20:40",
+  "note": "Сторінку анонсів не прочитано. WAN Carnival лишається ⚠️."
+ },
+ {
+  "exchange": "BingX",
+  "found": 0,
+  "checked": "30.11.2026 20:40",
+  "note": "Notice center не прочитано (доступ не підтверджено)."
+ },
+ {
+  "exchange": "DeFi / екосистеми",
+  "found": 0,
+  "checked": "30.11.2026 20:40",
+  "note": "Не охоплено в цьому запуску."
+ }
 ]
