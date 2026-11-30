@@ -234,7 +234,7 @@ details.foot > summary { cursor: pointer; }
   }
 
   function pickCard(r) {
-    const c = mk('div', null, 'pick');
+    const c = mk('div', null, 'pick'); c.id = 'q-' + String(r.id).replace(/[^a-z0-9_-]/gi, '');
     const n = mk('p', null, 'pick-name'); n.append(link(r.source_url, r.name)); c.append(n);
     const lf = left(r);
     const m = mk('p', null, 'line muted'); m.append(r.platform + ' · до ' + r.end_kyiv + ' · ', mk('span', lf.t, lf.u ? 'urgent' : '')); c.append(m);
@@ -347,6 +347,7 @@ details.foot > summary { cursor: pointer; }
       A = Array.isArray(a) ? a : []; LOG = Array.isArray(l) ? l : [];
       $('updated').textContent = meta && meta.updated_kyiv ? 'Оновлено ' + meta.updated_kyiv + ' (Київ)' : '';
       render();
+      if (location.hash) { const t = document.getElementById(decodeURIComponent(location.hash.slice(1))); if (t) { t.scrollIntoView({ block: 'center' }); t.style.outline = '2px solid var(--accent)'; t.style.outlineOffset = '2px'; } }
       setInterval(() => { kpis(); table(); }, 60000);
     })
     .catch((e) => { $('take').replaceChildren(mk('span', 'Не вдалося завантажити дані: ' + e.message, 'err')); });
