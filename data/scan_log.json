@@ -1,62 +1,62 @@
 [
  {
   "exchange": "Binance",
-  "found": 4,
-  "checked": "01.12.2026 08:22",
-  "note": "Сторінки анонсів (list/48, /93, /128) і Bonanza не прочитано: запит на доступ не підтверджено в автоматичному запуску. Записи збережено з попереднього скану."
+  "found": 6,
+  "checked": "01.12.2026 12:25",
+  "note": "Прочитано list/48, /93, /128. Нове: Word of the Day «Trust in Binance AI» (Free) і Team Up/Go Solo/Go Live до $2.4M. bStocks із нульовою maker-комісією — без окремого запису. /128 без нових записів."
  },
  {
   "exchange": "Bybit",
   "found": 1,
-  "checked": "01.12.2026 08:22",
-  "note": "announcements.bybit.com не прочитано (доступ не підтверджено). WSOT до 02.12 збережено без повторної перевірки."
+  "checked": "01.12.2026 12:25",
+  "note": "Прочитано announcements.bybit.com. Нове: P2P Kickstart (лише MENA/Південна Азія) — відхилено за регіоном. WSOT до 02.12 12:00."
  },
  {
   "exchange": "OKX",
   "found": 1,
-  "checked": "01.12.2026 08:22",
-  "note": "Latest events і Jumpstart не прочитано (доступ не підтверджено). Hold to Earn USDC збережено."
+  "checked": "01.12.2026 12:25",
+  "note": "Прочитано Latest events: нових анонсів після 17.11 немає. Jumpstart не перевіряли. Hold to Earn USDC збережено."
  },
  {
   "exchange": "Bitget",
   "found": 8,
-  "checked": "01.12.2026 08:22",
-  "note": "Прочитано Support «Ongoing competitions and promotions» і 8 статей. Додано: Candybomb #18 і #17, Onchain #138, PoolX SpaceX (лише нові), Super Earn Festival, CFD Championship #24. PoolX акцій і CandyBomb×XAUT закінчуються 01.12 13:00. Launchhub не читали."
+  "checked": "01.12.2026 12:25",
+  "note": "У цьому запуску не перечитували; записи з ранкового скану (08:50) збережено. PoolX акцій і CandyBomb XAUT завершуються сьогодні о 13:00."
  },
  {
   "exchange": "Gate",
-  "found": 1,
-  "checked": "01.12.2026 08:22",
-  "note": "gate.com/announcements не прочитано (доступ не підтверджено). Launchpool infiniFi (INFI) не перевірено. KOR #385 збережено."
+  "found": 2,
+  "checked": "01.12.2026 12:25",
+  "note": "Прочитано вкладку Latest. Нове: Futures Points Airdrop #175 (02.12). Статтю 103069 (F1 Prediction Challenge) не відрендерено. Категорію Launchpool окремо не читали; KOR #385 збережено."
  },
  {
   "exchange": "MEXC",
   "found": 2,
-  "checked": "01.12.2026 08:22",
-  "note": "Airdrop+ і Kickstarter не прочитано (доступ не підтверджено). NVDAX і VERITY збережено."
+  "checked": "01.12.2026 12:25",
+  "note": "Прочитано Airdrop+ і Kickstarter: нових анонсів після 23.11 немає. NVDAX підтверджено (до 04.12 10:00)."
  },
  {
   "exchange": "KuCoin",
   "found": 2,
-  "checked": "01.12.2026 08:22",
-  "note": "Анонси й Learn & Earn не прочитано (доступ не підтверджено). GAIB збережено."
+  "checked": "01.12.2026 12:25",
+  "note": "Список анонсів показує записи лише до 26.10 (схоже, застарілий кеш). Learn & Earn: KOR, RITUAL, NAORIS завершилися; GAIB на першій сторінці не видно — запис збережено без повторної перевірки."
  },
  {
   "exchange": "HTX",
   "found": 1,
-  "checked": "01.12.2026 08:22",
-  "note": "Сторінку анонсів не прочитано. WAN Carnival лишається ⚠️ (джерело — медіа)."
+  "checked": "01.12.2026 12:25",
+  "note": "Сторінку анонсів не читали. WAN Carnival лишається ⚠️."
  },
  {
   "exchange": "BingX",
   "found": 0,
-  "checked": "01.12.2026 08:22",
-  "note": "Notice center не прочитано (доступ не підтверджено)."
+  "checked": "01.12.2026 12:25",
+  "note": "Notice center не читали."
  },
  {
   "exchange": "DeFi / екосистеми",
   "found": 0,
-  "checked": "01.12.2026 08:22",
-  "note": "Не охоплено: пошук не дав свіжих результатів, сторінки Galxe/Layer3 не читали."
+  "checked": "01.12.2026 12:25",
+  "note": "Не охоплено в цьому запуску."
  }
 ]
