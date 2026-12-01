@@ -2,61 +2,61 @@
  {
   "exchange": "Binance",
   "found": 4,
-  "checked": "01.12.2026 08:50",
+  "checked": "01.12.2026 08:22",
   "note": "Сторінки анонсів (list/48, /93, /128) і Bonanza не прочитано: запит на доступ не підтверджено в автоматичному запуску. Записи збережено з попереднього скану."
  },
  {
   "exchange": "Bybit",
   "found": 1,
-  "checked": "01.12.2026 08:50",
+  "checked": "01.12.2026 08:22",
   "note": "announcements.bybit.com не прочитано (доступ не підтверджено). WSOT до 02.12 збережено без повторної перевірки."
  },
  {
   "exchange": "OKX",
   "found": 1,
-  "checked": "01.12.2026 08:50",
+  "checked": "01.12.2026 08:22",
   "note": "Latest events і Jumpstart не прочитано (доступ не підтверджено). Hold to Earn USDC збережено."
  },
  {
   "exchange": "Bitget",
   "found": 8,
-  "checked": "01.12.2026 08:50",
+  "checked": "01.12.2026 08:22",
   "note": "Прочитано Support «Ongoing competitions and promotions» і 8 статей. Додано: Candybomb #18 і #17, Onchain #138, PoolX SpaceX (лише нові), Super Earn Festival, CFD Championship #24. PoolX акцій і CandyBomb×XAUT закінчуються 01.12 13:00. Launchhub не читали."
  },
  {
   "exchange": "Gate",
   "found": 1,
-  "checked": "01.12.2026 08:50",
+  "checked": "01.12.2026 08:22",
   "note": "gate.com/announcements не прочитано (доступ не підтверджено). Launchpool infiniFi (INFI) не перевірено. KOR #385 збережено."
  },
  {
   "exchange": "MEXC",
   "found": 2,
-  "checked": "01.12.2026 08:50",
+  "checked": "01.12.2026 08:22",
   "note": "Airdrop+ і Kickstarter не прочитано (доступ не підтверджено). NVDAX і VERITY збережено."
  },
  {
   "exchange": "KuCoin",
   "found": 2,
-  "checked": "01.12.2026 08:50",
+  "checked": "01.12.2026 08:22",
   "note": "Анонси й Learn & Earn не прочитано (доступ не підтверджено). GAIB збережено."
  },
  {
   "exchange": "HTX",
   "found": 1,
-  "checked": "01.12.2026 08:50",
+  "checked": "01.12.2026 08:22",
   "note": "Сторінку анонсів не прочитано. WAN Carnival лишається ⚠️ (джерело — медіа)."
  },
  {
   "exchange": "BingX",
   "found": 0,
-  "checked": "01.12.2026 08:50",
+  "checked": "01.12.2026 08:22",
   "note": "Notice center не прочитано (доступ не підтверджено)."
  },
  {
   "exchange": "DeFi / екосистеми",
   "found": 0,
-  "checked": "01.12.2026 08:50",
+  "checked": "01.12.2026 08:22",
   "note": "Не охоплено: пошук не дав свіжих результатів, сторінки Galxe/Layer3 не читали."
  }
 ]
