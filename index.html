@@ -50,6 +50,8 @@ html[data-theme="light"] {
 .theme button { font-size: 13px; border: 0; background: transparent; color: var(--muted); min-height: 38px; padding: 0 12px; border-radius: 999px; cursor: pointer; }
 .theme button[aria-pressed="true"] { background: var(--chip); color: var(--fg); font-weight: 600; }
 * { box-sizing: border-box; }
+[hidden] { display: none !important; }
+#free-more { grid-template-columns: repeat(auto-fill, minmax(min(330px, 100%), 1fr)); }
 html { background: var(--bg); }
 body { margin: 0; background: var(--bg); color: var(--fg); font: 15px/1.5 var(--sans); font-variant-numeric: tabular-nums; -webkit-font-smoothing: antialiased; }
 a { color: var(--link); }
@@ -91,6 +93,11 @@ section { display: flex; flex-direction: column; gap: 16px; }
 .cta:hover { color: #1a1406; filter: brightness(1.08); }
 .ghost { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 16px; border-radius: 12px; border: 1px solid var(--line3); background: transparent; color: var(--fg); font-weight: 600; font-size: 14px; text-decoration: none; cursor: pointer; }
 .ghost:hover { color: var(--gold); border-color: var(--gold); }
+.more-btn { align-self: center; display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 22px; border-radius: 999px; border: 1px dashed var(--line3); background: var(--panel3); color: var(--fg); font-weight: 600; font-size: 15px; cursor: pointer; }
+.more-btn:hover { border-color: var(--green); color: var(--green); }
+.more-btn .n { min-width: 26px; height: 26px; padding: 0 8px; border-radius: 999px; background: var(--green); color: var(--bg); font-size: 13px; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; }
+.more-btn svg { transition: transform .2s; }
+.more-btn[aria-expanded="true"] svg { transform: rotate(180deg); }
 .extra { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; background: var(--panel3); border: 1px dashed var(--line3); border-radius: 16px; padding: 14px 18px; font-size: 14px; line-height: 1.45; scroll-margin-top: 24px; }
 .extra b { color: var(--green); }
 .filters { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -172,7 +179,8 @@ th { color: var(--muted); font-size: 12px; font-weight: 600; white-space: nowrap
       <span class="muted">Кожна займає ~2 хвилини. Кроки — з офіційних анонсів.</span>
     </div>
     <div class="free-grid" id="free"></div>
-    <div id="free-extra" style="display: flex; flex-direction: column; gap: 10px"></div>
+    <div class="free-grid" id="free-more" hidden></div>
+    <button type="button" class="more-btn" id="free-toggle" aria-expanded="false" aria-controls="free-more" hidden></button>
   </section>
 
   <section aria-labelledby="h-paid">
@@ -268,31 +276,34 @@ th { color: var(--muted); font-size: 12px; font-weight: 600; white-space: nowrap
     return h('details', { class: 'facts' }, h('summary', null, 'Підказки до квізу — ключові факти про проєкт'), h('ul', null, r.quiz_facts.map((x) => h('li', null, x))));
   }
 
+  let freeOpen = false;
+  function freeCard(r) {
+    const lf = left(r);
+    const steps = Array.isArray(r.quick_steps) && r.quick_steps.length ? r.quick_steps : parseSteps(r.steps);
+    const url = isUrl(r.quick_link) ? r.quick_link : r.source_url;
+    return h('article', { class: 'fcard', id: 'q-' + safeId(r.id) },
+      h('div', { class: 'fcard-top' }, h('span', null, r.platform + ' · ' + r.type), h('span', { class: 'pill ' + lf.c }, lf.t)),
+      h('div', null, h('div', { class: 'reward-big' }, r.reward_short || '—'), h('div', { class: 'fname' }, r.name)),
+      h('ol', { class: 'steps' }, steps.map((x) => h('li', null, x))),
+      facts(r),
+      h('div', { class: 'fcard-actions' },
+        isUrl(url) ? h('a', { class: 'cta', href: url, target: '_blank', rel: 'noopener noreferrer' }, r.quick_label || 'Відкрити кампанію') : null,
+        h('button', { type: 'button', class: 'ghost', onclick: () => openCard(r), 'aria-label': 'Деталі: ' + r.name }, 'Деталі')));
+  }
   function freeSection() {
     const F = A.filter((r) => live(r) && free(r)).sort((a, b) => (Number(b.score) - Number(a.score)) || byEnd(a, b));
     const hero = F.slice(0, 3), rest = F.slice(3);
     const g = $('free'); g.replaceChildren();
     if (!hero.length) g.append(h('p', { class: 'empty' }, 'Зараз немає Free-активностей.'));
-    hero.forEach((r) => {
-      const lf = left(r);
-      const steps = Array.isArray(r.quick_steps) && r.quick_steps.length ? r.quick_steps : parseSteps(r.steps);
-      const url = isUrl(r.quick_link) ? r.quick_link : r.source_url;
-      g.append(h('article', { class: 'fcard', id: 'q-' + safeId(r.id) },
-        h('div', { class: 'fcard-top' }, h('span', null, r.platform + ' · ' + r.type), h('span', { class: 'pill ' + lf.c }, lf.t)),
-        h('div', null, h('div', { class: 'reward-big' }, r.reward_short || '—'), h('div', { class: 'fname' }, r.name)),
-        h('ol', { class: 'steps' }, steps.map((s) => h('li', null, s))),
-        facts(r),
-        h('div', { class: 'fcard-actions' },
-          isUrl(url) ? h('a', { class: 'cta', href: url, target: '_blank', rel: 'noopener noreferrer' }, r.quick_label || 'Відкрити кампанію') : null,
-          h('button', { type: 'button', class: 'ghost', onclick: () => openCard(r), 'aria-label': 'Деталі: ' + r.name }, 'Деталі'))
-      ));
-    });
-    const x = $('free-extra'); x.replaceChildren();
-    rest.forEach((r) => {
-      x.append(h('div', { class: 'extra', id: 'q-' + safeId(r.id) },
-        h('div', null, h('b', null, 'Ще Free'), ' · ' + r.platform.split(' ')[0] + ' — ' + clean(r) + '. ' + (r.todo_short || '') + '. До ' + r.end_kyiv + '.'),
-        h('button', { type: 'button', class: 'ghost', onclick: () => openCard(r) }, 'Умови')));
-    });
+    hero.forEach((r) => g.append(freeCard(r)));
+    const m = $('free-more'), t = $('free-toggle');
+    m.replaceChildren(...rest.map(freeCard));
+    if (!rest.length) freeOpen = false;
+    m.hidden = !freeOpen; t.hidden = !rest.length;
+    t.setAttribute('aria-expanded', String(freeOpen));
+    t.replaceChildren(freeOpen ? 'Згорнути' : 'Більше Free-промоакцій', freeOpen ? '' : h('span', { class: 'n' }, rest.length));
+    t.insertAdjacentHTML('beforeend', '<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 9l6 6 6-6"></path></svg>');
+    t.onclick = () => { freeOpen = !freeOpen; freeSection(); if (!freeOpen) $('h-free').scrollIntoView({ block: 'start', behavior: 'smooth' }); };
   }
 
   const TIERS = ['вхід до $100', 'вхід $100–1,000', 'вхід від $1,000', 'невідомо'];
@@ -389,7 +400,8 @@ th { color: var(--muted); font-size: 12px; font-weight: 600; white-space: nowrap
   function jump() {
     if (!location.hash) return;
     const id = decodeURIComponent(location.hash.slice(1));
-    const el = document.getElementById(id);
+    let el = document.getElementById(id);
+    if (el && el.closest('#free-more') && !freeOpen) { freeOpen = true; freeSection(); el = document.getElementById(id); }
     if (!el) return;
     el.scrollIntoView({ block: 'center' });
     el.classList.add('flash');
