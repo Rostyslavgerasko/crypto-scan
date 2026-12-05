@@ -13,5 +13,10 @@
     "exchange": "MEXC",
     "url": "https://s.mexc.com/referral/Aa3P85U4eN",
     "label": "Реєстрація на MEXC"
+  },
+  {
+    "exchange": "KuCoin",
+    "url": "https://www.kucoin.com/r/rf/CXE6C63Y",
+    "label": "Реєстрація на KuCoin"
   }
 ]
