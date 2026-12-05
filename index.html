@@ -92,7 +92,6 @@ section { display: flex; flex-direction: column; gap: 16px; }
 .ref-row { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; font-size: 13px; color: var(--muted); }
 .ref-link { color: var(--fg); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--line3); }
 .ref-link:hover { color: var(--amber); }
-.ref-tag { font-size: 11px; border: 1px solid var(--line3); border-radius: 999px; padding: 1px 7px; }
 .cta { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 16px; border-radius: 14px; background: var(--amber); color: #1a1406; font-weight: 700; font-size: 15px; text-decoration: none; text-align: center; }
 .cta:hover { color: #1a1406; filter: brightness(1.08); }
 .ghost { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 16px; border-radius: 12px; border: 1px solid var(--line3); background: transparent; color: var(--fg); font-weight: 600; font-size: 14px; text-decoration: none; cursor: pointer; }
@@ -216,7 +215,7 @@ th { color: var(--muted); font-size: 12px; font-weight: 600; white-space: nowrap
   <footer>
     <div>
       <div class="t">Сповіщення про нові й ті, що закінчуються</div>
-      <p>Сайт оновлюється 4 рази на день: 08:13, 12:13, 15:13, 20:13 (Київ). ✅ — є офіційне першоджерело; ⚠️ — лише агрегатори чи медіа; 🚩 — спрацював червоний прапорець. «Вхід» — найменший капітал, з яким можна отримати нагороду; для порогу обороту береться ≈ поріг / 2. Оцінки вигоди — розрахунки, а не дані з джерела. Посилання «🎁 Реєстрація … реф.» — реферальні: новий користувач отримує бонус біржі, автор каналу — невелику винагороду; на добірку й порядок акцій вони не впливають, а назви акцій завжди ведуть на офіційні анонси. Це інформація для самостійного рішення, а не інвестиційна порада.</p>
+      <p>Сайт оновлюється 4 рази на день: 08:13, 12:13, 15:13, 20:13 (Київ). ✅ — є офіційне першоджерело; ⚠️ — лише агрегатори чи медіа; 🚩 — спрацював червоний прапорець. «Вхід» — найменший капітал, з яким можна отримати нагороду; для порогу обороту береться ≈ поріг / 2. Оцінки вигоди — розрахунки, а не дані з джерела. Посилання «🎁 Реєстрація на …» — реферальні: новий користувач отримує бонус біржі, автор каналу — невелику винагороду; на добірку й порядок акцій вони не впливають, а назви акцій завжди ведуть на офіційні анонси. Це інформація для самостійного рішення, а не інвестиційна порада.</p>
     </div>
     <a class="tg" href="https://t.me/cryptoscan_ua" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M21 4L3 11l6 2 2 6 3-4 5 4z"></path><path d="M9 13l12-9"></path></svg>Telegram @cryptoscan_ua</a>
   </footer>
@@ -280,8 +279,7 @@ th { color: var(--muted); font-size: 12px; font-weight: 600; white-space: nowrap
     const x = refFor(r); if (!x) return null;
     return h('div', { class: 'ref-row' },
       h('span', null, '🎁'),
-      h('a', { class: 'ref-link', href: x.url, target: '_blank', rel: 'noopener noreferrer sponsored' }, x.label || ('Реєстрація на ' + x.exchange)),
-      h('span', { class: 'ref-tag', title: 'Реферальне посилання: бонус новому користувачу, невелика винагорода автору каналу' }, 'реф.'));
+      h('a', { class: 'ref-link', href: x.url, target: '_blank', rel: 'noopener noreferrer sponsored' }, x.label || ('Реєстрація на ' + x.exchange)));
   }
 
   function facts(r) {
