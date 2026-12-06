@@ -478,7 +478,8 @@
     "budget_tier": "вхід $100–1,000",
     "budget_note": "Оцінка: $250 обороту для Lucky Draw ≈ $125 капіталу (купівля + продаж); для Carnival ($600) ≈ $300. Витрати — комісії та спред.",
     "todo_short": "Наторгувати $250+ GAIB (розіграш) / $600+ (рейтинг)",
-    "reward_short": "до 41,200 GAIB"
+    "reward_short": "до 41,200 GAIB",
+    "ending_alerted": true
   },
   {
     "id": "kucoin-gaib-learn",
@@ -996,7 +997,8 @@
     "min_budget": "вхід від $2,000",
     "budget_tier": "вхід від $1,000",
     "budget_note": "Оцінка: перша угода нових CFD-користувачів від 4,000 USDT обсягу / 2 ≈ $2,000 (з плечем маржа менша). Витрати — спред, комісії, ризик збитку.",
-    "source_url": "https://www.bitget.com/support/articles/12560603902004"
+    "source_url": "https://www.bitget.com/support/articles/12560603902004",
+    "ending_alerted": true
   },
   {
     "id": "bn-wotd-ai",
