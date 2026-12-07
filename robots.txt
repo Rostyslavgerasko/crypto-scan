@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://crypto-scan-ktyl.onrender.com/sitemap.xml
