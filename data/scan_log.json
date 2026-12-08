@@ -1,62 +1,62 @@
 [
-  {
-    "exchange": "Binance",
-    "found": 11,
-    "checked": "07.12.2026 20:20",
-    "note": "20:20: Сторінки анонсів (list/48, list/93) не прочитано — доступ до сторінок не отримано; WebSearch нових Launchpool/HODLer не показав. Записи збережено."
-  },
-  {
-    "exchange": "Bybit",
-    "found": 0,
-    "checked": "07.12.2026 20:20",
-    "note": "20:20: announcements.bybit.com не прочитано (доступ до сторінки не отримано); нових підтверджених активностей не знайдено."
-  },
-  {
-    "exchange": "OKX",
-    "found": 0,
-    "checked": "07.12.2026 20:20",
-    "note": "20:20: Сторінки не прочитано; нових підтверджених активностей не знайдено."
-  },
-  {
-    "exchange": "Bitget",
-    "found": 2,
-    "checked": "07.12.2026 20:20",
-    "note": "20:20: Сторінки не прочитано. Candybomb Carnival #18 переведено в «Завершено» (дедлайн 07.12 18:00). Super Earn Festival закінчується 08.12 18:00 — нагадування в каналі."
-  },
-  {
-    "exchange": "Gate",
-    "found": 0,
-    "checked": "07.12.2026 20:20",
-    "note": "20:20: gate.com/announcements не прочитано (доступ до сторінки не отримано); нових підтверджених активностей не додано."
-  },
-  {
-    "exchange": "MEXC",
-    "found": 1,
-    "checked": "07.12.2026 20:20",
-    "note": "20:20: Сторінки не прочитано; записи збережено."
-  },
-  {
-    "exchange": "KuCoin",
-    "found": 1,
-    "checked": "07.12.2026 20:20",
-    "note": "20:20: Сторінки не прочитано; запис Learn & Earn GAIB збережено."
-  },
-  {
-    "exchange": "HTX",
-    "found": 1,
-    "checked": "07.12.2026 20:20",
-    "note": "20:20: Сторінки не прочитано; запис WAN Carnival збережено (⚠️)."
-  },
-  {
-    "exchange": "BingX",
-    "found": 0,
-    "checked": "07.12.2026 20:20",
-    "note": "20:20: Сторінки не прочитано; нових активностей не знайдено."
-  },
-  {
-    "exchange": "DeFi / екосистеми",
-    "found": 0,
-    "checked": "07.12.2026 20:20",
-    "note": "20:20: Нових підтверджених кампаній не знайдено (Galxe/Layer3 не прочитано)."
-  }
+ {
+  "exchange": "Binance",
+  "found": 12,
+  "checked": "08.12.2026 08:40",
+  "note": "08:40: Анонси list/48 і list/93 прочитано. Нове: Word of the Day «Hong Kong Stocks on Binance» (Free, до 14.12). KOL Introduction Program S3 не додано (лише для афіліатів). RWUSD: нульова комісія завершується 09.12 01:59 (не нагорода). Нових Launchpool/HODLer немає."
+ },
+ {
+  "exchange": "Bybit",
+  "found": 0,
+  "checked": "08.12.2026 08:40",
+  "note": "08:40: announcements.bybit.com прочитано: нових Launchpool/змагань немає (лише Bybit Pay кешбек Steam, нові активи Easy Earn)."
+ },
+ {
+  "exchange": "OKX",
+  "found": 1,
+  "checked": "08.12.2026 08:40",
+  "note": "08:40: latest-events прочитано. Нове: Flash Earn Hold USDC для VIP (438,000 USDC, до 06.01.2027)."
+ },
+ {
+  "exchange": "Bitget",
+  "found": 2,
+  "checked": "08.12.2026 08:40",
+  "note": "08:40: bitget.com/support/categories не прочитано (помилка завантаження); записи збережено без змін."
+ },
+ {
+  "exchange": "Gate",
+  "found": 0,
+  "checked": "08.12.2026 08:40",
+  "note": "08:40: gate.com/announcements не прочитано (порожній вміст); нових підтверджених активностей не додано."
+ },
+ {
+  "exchange": "MEXC",
+  "found": 2,
+  "checked": "08.12.2026 08:40",
+  "note": "08:40: Airdrop і Kickstarter прочитано. Нове: Airdrop+ VerityAI Party (5–15.12). Нових Kickstarter немає."
+ },
+ {
+  "exchange": "KuCoin",
+  "found": 3,
+  "checked": "08.12.2026 08:40",
+  "note": "08:40: learn-and-earn прочитано. Нове: Learn & Earn PWT (Free, 08–22.12) і Spot Margin Trading до 102 USDT (до 16.12). Сторінку announcement не оновлено (кешована копія)."
+ },
+ {
+  "exchange": "HTX",
+  "found": 1,
+  "checked": "08.12.2026 08:40",
+  "note": "08:40: Сторінки не прочитано; запис WAN Carnival збережено (⚠️)."
+ },
+ {
+  "exchange": "BingX",
+  "found": 0,
+  "checked": "08.12.2026 08:40",
+  "note": "08:40: Сторінки не прочитано; нових активностей не знайдено."
+ },
+ {
+  "exchange": "DeFi / екосистеми",
+  "found": 0,
+  "checked": "08.12.2026 08:40",
+  "note": "08:40: Galxe/Layer3 не прочитано; нових підтверджених кампаній не знайдено."
+ }
 ]
