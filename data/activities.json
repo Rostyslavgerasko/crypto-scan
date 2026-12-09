@@ -682,7 +682,8 @@
     "budget_tier": "невідомо",
     "budget_note": "Невідомо.",
     "todo_short": "Торгувати WAN на споті",
-    "reward_short": "частка 10,000 USDT"
+    "reward_short": "частка 10,000 USDT",
+    "ending_alerted": true
   },
   {
     "id": "rej-bybit-southasia",
