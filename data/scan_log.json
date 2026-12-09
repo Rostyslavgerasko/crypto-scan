@@ -2,61 +2,61 @@
   {
     "exchange": "Binance",
     "found": 10,
-    "checked": "09.12.2026 12:13",
-    "note": "12:13: list/93 не прочитано (доступ відхилено); перевірено DORA Trading Competition і USDT 7% APR — обидві завершені (2025/жовтень 2026), не додано. BILL Alpha Trading Competition — лише медіа (червень 2026), не додано. S13 завершився 09.12 12:00 → «Завершено»."
+    "checked": "09.12.2026 15:13",
+    "note": "15:13: WebSearch знайшов Earn Christmas Special ($600K), Convert Christmas Exclusive (18,000 USDC) і #OneUnstoppableCommunity — перевірено першоджерела, усі завершені (грудень 2025 – січень 2026), не додано. Нових активностей немає."
   },
   {
     "exchange": "Bybit",
     "found": 0,
-    "checked": "09.12.2026 12:13",
-    "note": "12:13: окремо не перевірявся; записів немає."
+    "checked": "09.12.2026 15:13",
+    "note": "15:13: WebSearch дав лише прес-релізи 2025 (VIP Exclusive Airdrop); нових активностей немає."
   },
   {
     "exchange": "OKX",
     "found": 2,
-    "checked": "09.12.2026 12:13",
-    "note": "12:13: окремо не перевірявся; записи збережено."
+    "checked": "09.12.2026 15:13",
+    "note": "15:13: окремо не перевірявся; записи збережено."
   },
   {
     "exchange": "Bitget",
     "found": 1,
-    "checked": "09.12.2026 12:13",
-    "note": "12:13: WebSearch нового не дав (лише старі CandyBomb/Launchpool); launchhub не прочитано. Записи збережено."
+    "checked": "09.12.2026 15:13",
+    "note": "15:13: WebSearch дав лише Launchpool/CandyBomb 2025 (STABLE, US, THQ, COMMON); launchhub не прочитано. Записи збережено."
   },
   {
     "exchange": "Gate",
     "found": 0,
-    "checked": "09.12.2026 12:13",
-    "note": "12:13: WebSearch нового не дав."
+    "checked": "09.12.2026 15:13",
+    "note": "15:13: WebSearch нових Launchpool не дав."
   },
   {
     "exchange": "MEXC",
     "found": 1,
-    "checked": "09.12.2026 12:13",
-    "note": "12:13: WebSearch нового не дав. SOXL $50 завершився 09.12 10:00 → «Завершено»."
+    "checked": "09.12.2026 15:13",
+    "note": "15:13: kickstarter-33 (копія від 08.12) — нових записів від 01.12 немає; останні BTC (20.11) та ETH (27.11) Kickstarter. OPSWAP Kickstarter — суперечлива дата публікації (25.12.2025 vs 29.12.2026), поза 14-денним вікном, не додано."
   },
   {
     "exchange": "KuCoin",
     "found": 3,
-    "checked": "09.12.2026 12:13",
-    "note": "12:13: WebSearch нового не дав; learn-and-earn не прочитано. Записи збережено."
+    "checked": "09.12.2026 15:13",
+    "note": "15:13: WebSearch нового не дав; learn-and-earn не прочитано. Записи збережено."
   },
   {
     "exchange": "HTX",
     "found": 1,
-    "checked": "09.12.2026 12:13",
-    "note": "12:13: офіційні сторінки не прочитано; WAN Carnival збережено (до 10.12)."
+    "checked": "09.12.2026 15:13",
+    "note": "15:13: офіційні сторінки не прочитано; WAN Carnival збережено (до 10.12)."
   },
   {
     "exchange": "BingX",
     "found": 0,
-    "checked": "09.12.2026 12:13",
-    "note": "12:13: не перевірялося; записів немає."
+    "checked": "09.12.2026 15:13",
+    "note": "15:13: WebSearch дав лише кампанії 2025 (Christmas, Shards); нових активностей немає."
   },
   {
     "exchange": "DeFi / екосистеми",
     "found": 1,
-    "checked": "09.12.2026 12:13",
-    "note": "12:13: окремий пошук не проводився; Binance Wallet RWA Season збережено."
+    "checked": "09.12.2026 15:13",
+    "note": "15:13: окремий пошук не проводився; Binance Wallet RWA Season збережено."
   }
 ]
