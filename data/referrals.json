@@ -1,22 +1,27 @@
 [
-  {
-    "exchange": "Binance",
-    "url": "https://www.binance.com/referral/earn-together/refer2earn-usdc/claim?hl=uk-UA&ref=GRO_28502_TKUFP&utm_source=",
-    "label": "Реєстрація на Binance"
-  },
-  {
-    "exchange": "Bybit",
-    "url": "https://www.bybit.com/invite?ref=LY1JPV%230&medium=referral&utm_campaign=evergreen",
-    "label": "Реєстрація на Bybit"
-  },
-  {
-    "exchange": "MEXC",
-    "url": "https://s.mexc.com/referral/Aa3P85U4eN",
-    "label": "Реєстрація на MEXC"
-  },
-  {
-    "exchange": "KuCoin",
-    "url": "https://www.kucoin.com/r/rf/CXE6C63Y",
-    "label": "Реєстрація на KuCoin"
-  }
+ {
+  "exchange": "Binance",
+  "url": "https://www.binance.com/referral/earn-together/refer2earn-usdc/claim?hl=uk-UA&ref=GRO_28502_TKUFP&utm_source=",
+  "label": "Реєстрація на Binance"
+ },
+ {
+  "exchange": "Bybit",
+  "url": "https://www.bybit.com/invite?ref=LY1JPV%230&medium=referral&utm_campaign=evergreen",
+  "label": "Реєстрація на Bybit"
+ },
+ {
+  "exchange": "MEXC",
+  "url": "https://s.mexc.com/referral/Aa3P85U4eN",
+  "label": "Реєстрація на MEXC"
+ },
+ {
+  "exchange": "KuCoin",
+  "url": "https://www.kucoin.com/r/rf/CXE6C63Y",
+  "label": "Реєстрація на KuCoin"
+ },
+ {
+  "exchange": "OKX",
+  "url": "https://okx.com/join/LZBP5KHF",
+  "label": "Реєстрація на OKX"
+ }
 ]
