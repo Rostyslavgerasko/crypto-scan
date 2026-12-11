@@ -1,62 +1,62 @@
 [
   {
     "exchange": "Binance",
-    "found": 15,
-    "checked": "11.12.2026 12:19",
-    "note": "12:13: Сторінки анонсів не прочитано (WebFetch: PROVENANCE_REQUIRED для binance.com, bybit.com, okx.com, bitget.com, gate.com, mexc.com, kucoin.com); WebSearch нових підтверджених активностей не дав. Записи збережено з попереднього запуску (08:13). | 08:13: Прочитано список Latest Activities (стор. 1): нові — Alpha STRN (додано), квіз Binance Academy Bitcoin (відхилено: лише нові акаунти з 01.12), KGST Earn (відхилено: лише KYC під час акції). S15/S16, Treats, On-Chain S8, Alpha BILL підтверджено в списку. Сторінки list/48 і list/128 не читалися."
+    "found": 14,
+    "checked": "11.12.2026 15:20",
+    "note": "15:13: Сторінки анонсів не прочитано (WebFetch: PROVENANCE_REQUIRED для binance.com, bybit.com, okx.com, bitget.com, gate.com, mexc.com, kucoin.com); WebSearch нових підтверджених активностей не дав. Записи збережено з попереднього запуску; завершені переведено в «Завершено». Alpha CT завершилося 11.12 15:00. | 08:13: Прочитано список Latest Activities (стор. 1): нові — Alpha STRN (додано), квіз Binance Academy Bitcoin (відхилено: лише нові акаунти з 01.12), KGST Earn (відхилено: лише KYC під час акції). S15/S16, Treats, On-Chain S8, Alpha BILL підтверджено в списку. Сторінки list/48 і list/128 не читалися."
   },
   {
     "exchange": "Bybit",
     "found": 3,
-    "checked": "11.12.2026 12:19",
-    "note": "12:13: Сторінки анонсів не прочитано (WebFetch: PROVENANCE_REQUIRED для binance.com, bybit.com, okx.com, bitget.com, gate.com, mexc.com, kucoin.com); WebSearch нових підтверджених активностей не дав. Записи збережено з попереднього запуску (08:13). | 08:13: Прочитано анонс «2026 Recap» (додано, Free, регіон неясно). Список announcements.bybit.com і сторінку bybit.com/recap2026 не прочитано (WebFetch: PROVENANCE_REQUIRED)."
+    "checked": "11.12.2026 15:20",
+    "note": "15:13: Сторінки анонсів не прочитано (WebFetch: PROVENANCE_REQUIRED для binance.com, bybit.com, okx.com, bitget.com, gate.com, mexc.com, kucoin.com); WebSearch нових підтверджених активностей не дав. Записи збережено з попереднього запуску; завершені переведено в «Завершено». | 08:13: Прочитано анонс «2026 Recap» (додано, Free, регіон неясно). Список announcements.bybit.com і сторінку bybit.com/recap2026 не прочитано (WebFetch: PROVENANCE_REQUIRED)."
   },
   {
     "exchange": "OKX",
     "found": 2,
-    "checked": "11.12.2026 12:19",
-    "note": "12:13: Сторінки анонсів не прочитано (WebFetch: PROVENANCE_REQUIRED для binance.com, bybit.com, okx.com, bitget.com, gate.com, mexc.com, kucoin.com); WebSearch нових підтверджених активностей не дав. Записи збережено з попереднього запуску (08:13). | 08:13: Прочитано Latest Announcements (стор. 1): нових промо з 07.12 немає (лише делістинг ACE і VIP-пороги США). Існуючі записи збережено."
+    "checked": "11.12.2026 15:20",
+    "note": "15:13: Сторінки анонсів не прочитано (WebFetch: PROVENANCE_REQUIRED для binance.com, bybit.com, okx.com, bitget.com, gate.com, mexc.com, kucoin.com); WebSearch нових підтверджених активностей не дав. Записи збережено з попереднього запуску; завершені переведено в «Завершено». | 08:13: Прочитано Latest Announcements (стор. 1): нових промо з 07.12 немає (лише делістинг ACE і VIP-пороги США). Існуючі записи збережено."
   },
   {
     "exchange": "Bitget",
     "found": 7,
-    "checked": "11.12.2026 12:19",
-    "note": "12:13: Сторінки анонсів не прочитано (WebFetch: PROVENANCE_REQUIRED для binance.com, bybit.com, okx.com, bitget.com, gate.com, mexc.com, kucoin.com); WebSearch нових підтверджених активностей не дав. Записи збережено з попереднього запуску (08:13). | 08:13: Прочитано Competitions and promotions (стор. 1) і 6 статей: додано Candybomb #20, #21, CandyBomb×STRN, PoolX ETH, PoolX BGBTC, Super Earn (продовжено до 31.12). Onchain challenge #140, CFD #25, CFD demo, Live Streamer не відкривалися. launchhub не читався."
+    "checked": "11.12.2026 15:20",
+    "note": "15:13: Сторінки анонсів не прочитано (WebFetch: PROVENANCE_REQUIRED для binance.com, bybit.com, okx.com, bitget.com, gate.com, mexc.com, kucoin.com); WebSearch нових підтверджених активностей не дав. Записи збережено з попереднього запуску; завершені переведено в «Завершено». | 08:13: Прочитано Competitions and promotions (стор. 1) і 6 статей: додано Candybomb #20, #21, CandyBomb×STRN, PoolX ETH, PoolX BGBTC, Super Earn (продовжено до 31.12). Onchain challenge #140, CFD #25, CFD demo, Live Streamer не відкривалися. launchhub не читався."
   },
   {
     "exchange": "Gate",
     "found": 3,
-    "checked": "11.12.2026 12:19",
-    "note": "12:13: Сторінки анонсів не прочитано (WebFetch: PROVENANCE_REQUIRED для binance.com, bybit.com, okx.com, bitget.com, gate.com, mexc.com, kucoin.com); WebSearch нових підтверджених активностей не дав. Записи збережено з попереднього запуску (08:13). | 08:13: Прочитано /announcements (стор. 1). Знайдено, але не відкрито (WebFetch: PROVENANCE_REQUIRED): Trenches Check-in Sprint #6, New User Challenge Phase 2, CFD Golden Season — не додано. Launchpool #389 XAUT і Baola підтверджено в списку."
+    "checked": "11.12.2026 15:20",
+    "note": "15:13: Сторінки анонсів не прочитано (WebFetch: PROVENANCE_REQUIRED для binance.com, bybit.com, okx.com, bitget.com, gate.com, mexc.com, kucoin.com); WebSearch нових підтверджених активностей не дав. Записи збережено з попереднього запуску; завершені переведено в «Завершено». | 08:13: Прочитано /announcements (стор. 1). Знайдено, але не відкрито (WebFetch: PROVENANCE_REQUIRED): Trenches Check-in Sprint #6, New User Challenge Phase 2, CFD Golden Season — не додано. Launchpool #389 XAUT і Baola підтверджено в списку."
   },
   {
     "exchange": "MEXC",
     "found": 2,
-    "checked": "11.12.2026 12:19",
-    "note": "12:13: Сторінки анонсів не прочитано (WebFetch: PROVENANCE_REQUIRED для binance.com, bybit.com, okx.com, bitget.com, gate.com, mexc.com, kucoin.com); WebSearch нових підтверджених активностей не дав. Записи збережено з попереднього запуску (08:13). | 08:13: Прочитано тег Airdrop+ (стор. 1): нових з 05.12, крім Saturn (STRN, вже є), немає. Kickstarter не читався."
+    "checked": "11.12.2026 15:20",
+    "note": "15:13: Сторінки анонсів не прочитано (WebFetch: PROVENANCE_REQUIRED для binance.com, bybit.com, okx.com, bitget.com, gate.com, mexc.com, kucoin.com); WebSearch нових підтверджених активностей не дав. Записи збережено з попереднього запуску; завершені переведено в «Завершено». | 08:13: Прочитано тег Airdrop+ (стор. 1): нових з 05.12, крім Saturn (STRN, вже є), немає. Kickstarter не читався."
   },
   {
     "exchange": "KuCoin",
     "found": 3,
-    "checked": "11.12.2026 12:19",
-    "note": "12:13: Сторінки анонсів не прочитано (WebFetch: PROVENANCE_REQUIRED для binance.com, bybit.com, okx.com, bitget.com, gate.com, mexc.com, kucoin.com); WebSearch нових підтверджених активностей не дав. Записи збережено з попереднього запуску (08:13). | 08:13: Знайдено блог KuCoin PROOF Holiday Edition (до 2.5M USDT, старт 10.12) — дата завершення не вказана, сторінку кампанії і kucoin.com/learn-and-earn не прочитано (PROVENANCE_REQUIRED); не додано. Існуючі записи збережено без повторної перевірки."
+    "checked": "11.12.2026 15:20",
+    "note": "15:13: Сторінки анонсів не прочитано (WebFetch: PROVENANCE_REQUIRED для binance.com, bybit.com, okx.com, bitget.com, gate.com, mexc.com, kucoin.com); WebSearch нових підтверджених активностей не дав. Записи збережено з попереднього запуску; завершені переведено в «Завершено». | 08:13: Знайдено блог KuCoin PROOF Holiday Edition (до 2.5M USDT, старт 10.12) — дата завершення не вказана, сторінку кампанії і kucoin.com/learn-and-earn не прочитано (PROVENANCE_REQUIRED); не додано. Існуючі записи збережено без повторної перевірки."
   },
   {
     "exchange": "HTX",
     "found": 0,
-    "checked": "11.12.2026 12:19",
-    "note": "12:13: Сторінки анонсів не прочитано (WebFetch: PROVENANCE_REQUIRED для binance.com, bybit.com, okx.com, bitget.com, gate.com, mexc.com, kucoin.com); WebSearch нових підтверджених активностей не дав. Записи збережено з попереднього запуску (08:13). | 08:13: Не перевірялося в цьому запуску; WAN Carnival завершено 10.12."
+    "checked": "11.12.2026 15:20",
+    "note": "15:13: Сторінки анонсів не прочитано (WebFetch: PROVENANCE_REQUIRED для binance.com, bybit.com, okx.com, bitget.com, gate.com, mexc.com, kucoin.com); WebSearch нових підтверджених активностей не дав. Записи збережено з попереднього запуску; завершені переведено в «Завершено». | 08:13: Не перевірялося в цьому запуску; WAN Carnival завершено 10.12."
   },
   {
     "exchange": "BingX",
     "found": 0,
-    "checked": "11.12.2026 12:19",
-    "note": "12:13: Сторінки анонсів не прочитано (WebFetch: PROVENANCE_REQUIRED для binance.com, bybit.com, okx.com, bitget.com, gate.com, mexc.com, kucoin.com); WebSearch нових підтверджених активностей не дав. Записи збережено з попереднього запуску (08:13). | 08:13: Не перевірялося в цьому запуску."
+    "checked": "11.12.2026 15:20",
+    "note": "15:13: Сторінки анонсів не прочитано (WebFetch: PROVENANCE_REQUIRED для binance.com, bybit.com, okx.com, bitget.com, gate.com, mexc.com, kucoin.com); WebSearch нових підтверджених активностей не дав. Записи збережено з попереднього запуску; завершені переведено в «Завершено». | 08:13: Не перевірялося в цьому запуску."
   },
   {
     "exchange": "DeFi / екосистеми",
     "found": 1,
-    "checked": "11.12.2026 12:19",
-    "note": "12:13: Сторінки анонсів не прочитано (WebFetch: PROVENANCE_REQUIRED для binance.com, bybit.com, okx.com, bitget.com, gate.com, mexc.com, kucoin.com); WebSearch нових підтверджених активностей не дав. Записи збережено з попереднього запуску (08:13). | 08:13: Не перевірялося в цьому запуску; Binance Wallet RWA Season збережено."
+    "checked": "11.12.2026 15:20",
+    "note": "15:13: Сторінки анонсів не прочитано (WebFetch: PROVENANCE_REQUIRED для binance.com, bybit.com, okx.com, bitget.com, gate.com, mexc.com, kucoin.com); WebSearch нових підтверджених активностей не дав. Записи збережено з попереднього запуску; завершені переведено в «Завершено». | 08:13: Не перевірялося в цьому запуску; Binance Wallet RWA Season збережено."
   }
 ]
