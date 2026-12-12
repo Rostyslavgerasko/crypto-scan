@@ -2,61 +2,61 @@
  {
   "exchange": "Binance",
   "found": 14,
-  "checked": "11.12.2026 20:20",
-  "note": "Прочитано список Latest Activities (list/93): нове — USDC Flexible до 5% APR (відхилено: умова KYC у період акції), South Asia Referral Rumble (лише Південна Азія). Решта вже в базі."
+  "checked": "12.12.2026 08:19",
+  "note": "Сторінки list/93, /48, /128 не прочитано (WebFetch: PROVENANCE_REQUIRED). WebSearch не дав нових анонсів із підтвердженою датою; записи залишено без змін. Завершених чи тих, що закінчуються протягом 24 год, немає; пост у Telegram не публікувався."
  },
  {
   "exchange": "Bybit",
   "found": 3,
-  "checked": "11.12.2026 20:20",
-  "note": "announcements.bybit.com не прочитано (WebFetch: PROVENANCE_REQUIRED); записи залишено без змін."
+  "checked": "12.12.2026 08:19",
+  "note": "announcements.bybit.com не перевірено (WebFetch недоступний); WebSearch нових актуальних анонсів не дав. Записи без змін."
  },
  {
   "exchange": "OKX",
   "found": 2,
-  "checked": "11.12.2026 20:20",
-  "note": "okx.com/ua/help/section/latest-events не прочитано (WebFetch: PROVENANCE_REQUIRED); записи залишено без змін."
+  "checked": "12.12.2026 08:19",
+  "note": "Сторінки OKX не прочитано (WebFetch недоступний); записи без змін."
  },
  {
   "exchange": "Bitget",
   "found": 7,
-  "checked": "11.12.2026 20:20",
-  "note": "Сторінки support/launchhub не читалися цього запуску; WebSearch нових підтверджених активностей не дав. Записи залишено без змін."
+  "checked": "12.12.2026 08:19",
+  "note": "Сторінки support/launchhub не прочитано (WebFetch недоступний); записи без змін."
  },
  {
   "exchange": "Gate",
   "found": 3,
-  "checked": "11.12.2026 20:20",
-  "note": "gate.com/announcements не прочитано (WebFetch: PROVENANCE_REQUIRED); записи залишено без змін."
+  "checked": "12.12.2026 08:19",
+  "note": "gate.com/announcements не прочитано (WebFetch недоступний); записи без змін."
  },
  {
   "exchange": "MEXC",
   "found": 5,
-  "checked": "11.12.2026 20:20",
-  "note": "Прочитано Airdrop+ і Ongoing events: нові — CT Launchpool (720,000 CT), $1M Concrete 0-Fee Gala, Daily Combo Prediction Challenge. Сторінки подій із T&C (launchpool/concrete, campaigns) не прочитано — регіон неясно."
+  "checked": "12.12.2026 08:19",
+  "note": "Сторінки airdrop-32 і kickstarter-33 не прочитано (WebFetch: PROVENANCE_REQUIRED); записи без змін."
  },
  {
   "exchange": "KuCoin",
   "found": 4,
-  "checked": "11.12.2026 20:20",
-  "note": "Прочитано Learn & Earn: додано KuMining (купони 18 USDT, потрібна купівля хешрейту); VERITY-курс завершився 10.12; Futures-курс (25 USDT) — сторінка застаріла, не додано."
+  "checked": "12.12.2026 08:19",
+  "note": "kucoin.com/learn-and-earn і /announcement не прочитано (WebFetch: PROVENANCE_REQUIRED); записи без змін."
  },
  {
   "exchange": "HTX",
   "found": 0,
-  "checked": "11.12.2026 20:20",
-  "note": "Не перевірялося цього запуску (джерела недоступні через WebFetch)."
+  "checked": "12.12.2026 08:19",
+  "note": "Не перевірялося (WebFetch недоступний)."
  },
  {
   "exchange": "BingX",
   "found": 0,
-  "checked": "11.12.2026 20:20",
-  "note": "Не перевірялося цього запуску (джерела недоступні через WebFetch)."
+  "checked": "12.12.2026 08:19",
+  "note": "Не перевірялося (WebFetch недоступний)."
  },
  {
   "exchange": "DeFi / екосистеми",
   "found": 0,
-  "checked": "11.12.2026 20:20",
-  "note": "Нових підтверджених кампаній не знайдено."
+  "checked": "12.12.2026 08:19",
+  "note": "Нових підтверджених кампаній не знайдено (WebFetch недоступний)."
  }
 ]
