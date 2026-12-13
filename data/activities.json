@@ -1819,7 +1819,8 @@
   "min_budget": "вхід: невідомо",
   "budget_tier": "невідомо",
   "budget_note": "Мінімальний обсяг у статті не вказано; капітал лишається вашим, реальні витрати — комісії та спред.",
-  "source_url": "https://www.bitget.com/support/articles/12560603902493"
+  "source_url": "https://www.bitget.com/support/articles/12560603902493",
+  "ending_alerted": true
  },
  {
   "bucket": "active",
@@ -2359,7 +2360,8 @@
   "min_budget_usd": 25,
   "min_budget": "вхід від $25",
   "budget_tier": "вхід до $100",
-  "budget_note": "Оцінка: 50 USDT денного обсягу ÷ 2 ≈ $25 капіталу. Капітал повертається частково — спред і ціна мемкоїнів можуть з’їсти більше, ніж ваучер."
+  "budget_note": "Оцінка: 50 USDT денного обсягу ÷ 2 ≈ $25 капіталу. Капітал повертається частково — спред і ціна мемкоїнів можуть з’їсти більше, ніж ваучер.",
+  "ending_alerted": true
  },
  {
   "id": "bitget-cfd-demo",
