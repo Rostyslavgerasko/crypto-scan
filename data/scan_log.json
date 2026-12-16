@@ -1,62 +1,62 @@
 [
  {
   "exchange": "Binance",
-  "found": 17,
-  "checked": "16.12.2026 08:20",
-  "note": "Прочитано list/93 і list/48 (кешовані копії від 15.12), list/128 і деталі двох нових анонсів. Нове: Year-End Exclusive (фіат/купівля, 20,000 USDC). Earn Yield Arena (16.12) — набір Earn-пропозицій, окремо не додано (USDC Flexible вже є в архіві)."
+  "found": 16,
+  "checked": "16.12.2026 12:25",
+  "note": "list/93 віддає кешовану копію від 15.12 23:17 UTC; list/48 актуальний (16.12). Нових промо, крім уже доданого Year-End Exclusive, немає; Earn Yield Arena — добірка Earn-продуктів, окремо не додано. S15 завершено."
  },
  {
   "exchange": "Bybit",
-  "found": 4,
-  "checked": "16.12.2026 08:20",
-  "note": "Прочитано 1-шу сторінку announcements.bybit.com: нове лише «[MENA exclusive] New VIPs… 50% APR Boost» — регіон MENA, Україні недоступно, не додано."
+  "found": 5,
+  "checked": "16.12.2026 12:25",
+  "note": "Прочитано announcements.bybit.com: нове — USD1 Hold & Earn (500,000 USD1, з 17.12). [MENA exclusive] VIP APR Boost — Україні недоступно, не додано."
  },
  {
   "exchange": "OKX",
   "found": 3,
-  "checked": "16.12.2026 08:20",
-  "note": "Сторінки latest-events/Jumpstart у цьому запуску не читалися; записи збережено без змін."
+  "checked": "16.12.2026 12:25",
+  "note": "latest-events — копія від 15.12 05:50 UTC: Hold to Earn 500,000 USDT (токенізовані акції) уже є в даних. Jumpstart — нових записів немає."
  },
  {
   "exchange": "Bitget",
-  "found": 8,
-  "checked": "16.12.2026 08:20",
-  "note": "Сторінки support/launchhub у цьому запуску не читалися (JS-сторінки); записи збережено без змін. CandyBomb × STRN завершується 17.12 06:00 — позначено в каналі."
+  "found": 7,
+  "checked": "16.12.2026 12:25",
+  "note": "bitget.com/support/categories повертає помилку (client_error) — сторінку не прочитано; записи збережено. PoolX bgBTC завершено."
  },
  {
   "exchange": "Gate",
   "found": 8,
-  "checked": "16.12.2026 08:20",
-  "note": "gate.com/announcements віддає застарілу кешовану копію (27.10.2026) без списку анонсів — сторінку не прочитано; записи збережено."
+  "checked": "16.12.2026 12:25",
+  "note": "gate.com/announcements — застаріла кешована копія (27.10.2026), сторінку не прочитано; записи збережено."
  },
  {
   "exchange": "MEXC",
   "found": 5,
-  "checked": "16.12.2026 08:20",
-  "note": "Прочитано тег Airdrop+: нових записів за 15–16.12 немає (STRN триває до 20.12)."
+  "checked": "16.12.2026 12:25",
+  "note": "Тег Airdrop+ (копія 16.12): нових записів за 15–16.12 немає."
  },
  {
   "exchange": "KuCoin",
-  "found": 12,
-  "checked": "16.12.2026 08:20",
-  "note": "Прочитано kucoin.com/announcement: нове — GenLayer (GEN) GemPool (4.4M GEN), GemSlot-кампанія (1.52M GEN) і Learn & Earn GEN (152,000 GEN, з 17.12)."
+  "found": 11,
+  "checked": "16.12.2026 12:25",
+  "note": "kucoin.com/announcement — застаріла копія (27.10.2026), не прочитано; Learn & Earn (копія 16.12) — нових курсів немає, таймери не відображаються. Learn & Earn Margin завершено."
  },
  {
   "exchange": "HTX",
   "found": 0,
-  "checked": "16.12.2026 08:20",
-  "note": "Сторінки анонсів у цьому запуску не читалися."
+  "checked": "16.12.2026 12:25",
+  "note": "Сторінка анонсів повертає порожню відповідь (JS) — не прочитано."
  },
  {
   "exchange": "BingX",
   "found": 0,
-  "checked": "16.12.2026 08:20",
-  "note": "Сторінки анонсів у цьому запуску не читалися."
+  "checked": "16.12.2026 12:25",
+  "note": "Announcement Center відображається лише через JS — список не прочитано."
  },
  {
   "exchange": "DeFi / екосистеми",
   "found": 0,
-  "checked": "16.12.2026 08:20",
+  "checked": "16.12.2026 12:25",
   "note": "Окремого обходу Galxe/Layer3/DefiLlama у цьому запуску не було."
  }
 ]
