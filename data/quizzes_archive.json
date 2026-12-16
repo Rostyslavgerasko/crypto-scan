@@ -471,5 +471,52 @@
    "Загальна емісія — 1,000,000,000 PHELIX; на TGE — 400M (40%); найбільші частки: Ecosystem Growth 22%, Strategic/Private Sale 20%, Community & Rewards 18% (opnhelix.xyz).",
    "Проєкт заявляє стратегічний раунд $5M за ціною $0.025; публічного продажу не було (opnhelix.xyz)."
   ]
+ },
+ "kucoin-gen-learn": {
+  "id": "kucoin-gen-learn",
+  "bucket": "active",
+  "name": "KuCoin Learn & Earn — GenLayer (GEN), 152,000 GEN",
+  "platform": "KuCoin",
+  "type": "Квіз / Learn & Earn",
+  "token": "GEN (GenLayer, Base)",
+  "about": "GenLayer — «adjudication layer for the agentic economy»: блокчейн-шар для бездовірчого вирішення контрактних і спірних питань за допомогою ШІ (Intelligent Contracts). Токен GEN у мережі Base, загальна емісія 4,2 млрд.",
+  "start_kyiv": "17.12.2026 10:00",
+  "end_kyiv": "31.12.2026 10:00",
+  "end_utc": "2026-12-31T08:00:00Z",
+  "steps": "1) Увійти в KuCoin (KYC). 2) З 17.12 10:00 відкрити Learn & Earn GEN (сторінка уроку ще «coming soon»). 3) Пройти навчання, квіз і вказані завдання — нагороди за принципом «хто перший».",
+  "requirements": "Повний KYC; без субакаунтів; одна особа — один учасник. Конкретні завдання ще не опубліковано.",
+  "pool": "152,000 GEN, розподіл за принципом «хто перший» (розмір нагороди на учасника не вказано).",
+  "estimate": "Оцінка: невідомо до публікації уроку; пул 152,000 GEN ділиться між першими учасниками.",
+  "effort": "низькі",
+  "score": 2,
+  "risks": "Новий токен (торгівля з 15.12.2026, висока волатильність); KuCoin може змінити чи скасувати акцію. Завдання ще не опубліковані — можуть вимагати торгівлі.",
+  "region": "неясно",
+  "region_note": "В анонсі кампанії регіональних обмежень не перелічено.",
+  "status": "✅ підтверджено",
+  "source": "KuCoin Announcement",
+  "source_url": "https://www.kucoin.com/announcement/en-genlayer-gen-listing-campaign-1672000-gen-giveaway",
+  "updated": "2026-12-15",
+  "todo_short": "Пройти урок і квіз GEN (з 17.12)",
+  "reward_short": "частка 152,000 GEN",
+  "min_budget_usd": 0,
+  "min_budget": "Free",
+  "budget_tier": "Free",
+  "budget_note": "За анонсом — навчання, квіз і завдання без вказаного депозиту. Якщо серед завдань буде торгове — знадобиться невеликий капітал.",
+  "quick_link": "https://www.kucoin.com/learn-and-earn",
+  "quick_label": "Відкрити KuCoin Learn & Earn",
+  "quick_steps": [
+   "Увійдіть у KuCoin (потрібен повний KYC).",
+   "З 17.12 10:00 (Київ) знайдіть курс GenLayer (GEN) у розділі Learn & Earn.",
+   "Пройдіть урок і відповідайте на всі питання квізу.",
+   "Виконайте вказані завдання до 31.12 10:00 — пул 152,000 GEN роздають першим учасникам, тож краще не зволікати."
+  ],
+  "quiz_facts": [
+   "GenLayer описує себе як «the adjudication layer for the agentic economy» — шар для бездовірчого вирішення контрактних і спірних питань за допомогою ШІ (анонс KuCoin).",
+   "Intelligent Contracts — смарт-контракти з ШІ: можуть використовувати AI-моделі, отримувати дані з інтернету й обробляти природну мову (genlayer.com).",
+   "Консенсус називається Optimistic Democracy: валідатори, кожен з'єднаний з іншою LLM, перевіряють пропозицію лідера; є вікно апеляції (genlayer.com).",
+   "Токен GEN торгується на KuCoin у парі GEN/USDT з 15.12.2026 14:00 (Київ); депозити — у мережі Base (анонс KuCoin).",
+   "Загальна емісія GEN — 4,200,000,000 (анонс KuCoin).",
+   "У 2024 році GenLayer залучив $7,5M seed-раунду на чолі з North Island Ventures (Node Capital, Arrington Capital та ін.) (genlayer.com)."
+  ]
  }
 }
