@@ -122,7 +122,8 @@
   "budget_tier": "невідомо",
   "budget_note": "Гроші йдуть на купівлю STABLE; капітал лишається в токені (ціновий ризик). Потрібний обсяг для топ-2,000 невідомий.",
   "todo_short": "Купувати STABLE у Binance Wallet/Alpha",
-  "reward_short": "≈ 2,500 STABLE (топ-2,000)"
+  "reward_short": "≈ 2,500 STABLE (топ-2,000)",
+  "ending_alerted": true
  },
  {
   "id": "mexc-btc-launchpad-r2",
