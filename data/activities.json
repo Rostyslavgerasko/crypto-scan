@@ -286,38 +286,6 @@
   "ending_alerted": true
  },
  {
-  "id": "mexc-verity",
-  "bucket": "rejected",
-  "name": "MEXC Airdrop+: VerityAI (VERITY)",
-  "platform": "MEXC",
-  "type": "Airdrop+ (новий лістинг)",
-  "token": "VERITY (Innovation Zone)",
-  "about": "VerityAI — «децентралізована інфраструктура репутації»: прогнози й аналітику користувачів записують як ончейн-репутацію. Контракт на Etherscan (ймовірно, Ethereum). Емісія — 100M.",
-  "start_kyiv": "25.11.2026 10:00",
-  "end_kyiv": "05.12.2026 10:00",
-  "end_utc": "2026-12-05T08:00:00Z",
-  "steps": "1) Натиснути Register Now на сторінці події. 2) Виконати завдання, вказані там (в анонсі не розписані).",
-  "requirements": "Невідомо: умови лише на сторінці події.",
-  "pool": "70,000 USDT; розподіл за завданнями невідомий.",
-  "estimate": "Невідомо: умов немає в анонсі.",
-  "effort": "середні",
-  "score": 1,
-  "risks": "Завершено. Завершено. Innovation Zone (ранні, ризиковані проєкти); маловідомий проєкт без публічних даних про команду й інвесторів у звіті; умови непрозорі. Анонс востаннє перевірено 30.11.2026 (період 25.11 08:00 – 05.12 08:00 UTC); 01.12.2026 сторінку не прочитано. Анонс повторно перевірено 02.12.2026 12:13. Не вдалося повторно перевірити 04.12.2026 15:19 (сторінку не прочитано в автоматичному запуску).",
-  "region": "неясно",
-  "region_note": "В анонсі не вказано.",
-  "status": "✅ підтверджено",
-  "source": "MEXC Announcements",
-  "source_url": "https://www.mexc.com/announcements/article/first-in-market-17827791539815",
-  "updated": "2026-11-19",
-  "min_budget_usd": null,
-  "min_budget": "вхід: невідомо",
-  "budget_tier": "—",
-  "budget_note": "Невідомо: умови лише на сторінці події.",
-  "todo_short": "Зареєструватися й виконати завдання",
-  "reward_short": "частка 70,000 USDT",
-  "ending_alerted": true
- },
- {
   "id": "kucoin-gaib-gemslot",
   "bucket": "rejected",
   "name": "KuCoin GemSlot Carnival — GAIB",
@@ -1383,7 +1351,8 @@
   "reward_short": "частка $5,000 STRN (спот)",
   "bucket": "active",
   "min_budget": "вхід: невідомо",
-  "budget_tier": "невідомо"
+  "budget_tier": "невідомо",
+  "ending_alerted": true
  },
  {
   "id": "mexc-predict-airdrop",
@@ -2615,7 +2584,8 @@
   "min_budget_usd": null,
   "min_budget": "вхід: невідомо",
   "budget_tier": "невідомо",
-  "budget_note": "Завдання та пороги на сторінці події не прочитано; зазвичай Airdrop+ має депозитні й торгові завдання."
+  "budget_note": "Завдання та пороги на сторінці події не прочитано; зазвичай Airdrop+ має депозитні й торгові завдання.",
+  "ending_alerted": true
  },
  {
   "id": "gate-stock-lead-welcome",
