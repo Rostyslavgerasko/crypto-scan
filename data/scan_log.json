@@ -2,61 +2,61 @@
  {
   "exchange": "Binance",
   "found": 14,
-  "checked": "18.12.2026 20:20",
-  "note": "Сторінки анонсів не прочитано (WebFetch не підтверджено). WebSearch нових HODLer Airdrops/Launchpool за грудень не дав; записи збережено."
+  "checked": "19.12.2026 08:19",
+  "note": "WebSearch: нових кампаній за 15–19.12 не знайдено (знайдено лише Convert Christmas Exclusive 2025 — завершено 02.01.2026, не додано). list/93 не прочитано (доступ не підтверджено)."
  },
  {
   "exchange": "Bybit",
   "found": 5,
-  "checked": "18.12.2026 20:20",
-  "note": "announcements.bybit.com не прочитано. Нового в пошуку не знайдено; записи збережено."
+  "checked": "19.12.2026 08:19",
+  "note": "announcements.bybit.com не прочитано; нового в пошуку не знайдено; записи збережено."
  },
  {
   "exchange": "OKX",
   "found": 3,
-  "checked": "18.12.2026 20:20",
+  "checked": "19.12.2026 08:19",
   "note": "Сторінки анонсів не прочитано; нових кампаній у пошуку не знайдено."
  },
  {
   "exchange": "Bitget",
   "found": 4,
-  "checked": "18.12.2026 20:20",
-  "note": "WebSearch дав лише старі Launchpool (THQ/STABLE 2025). Launchhub і support-статті не прочитано."
+  "checked": "19.12.2026 08:19",
+  "note": "Launchhub і support-статті не прочитано; WebSearch дав лише старі CandyBomb/Launchpool 2025. Записи збережено."
  },
  {
   "exchange": "Gate",
   "found": 8,
-  "checked": "18.12.2026 20:20",
-  "note": "gate.com/announcements не прочитано. Нового Launchpool у пошуку немає; записи збережено."
+  "checked": "19.12.2026 08:19",
+  "note": "gate.com/announcements не прочитано; нового у пошуку не знайдено; записи збережено."
  },
  {
   "exchange": "MEXC",
   "found": 6,
-  "checked": "18.12.2026 20:20",
-  "note": "Сторінки анонсів не прочитано; пошук нових Airdrop+ дав лише старі новини."
+  "checked": "19.12.2026 08:19",
+  "note": "Прочитано tag/kickstarter-33: найновіший анонс — GNOT (09.12.2026), нових Kickstarter/Airdrop+ за 10–19.12 немає."
  },
  {
   "exchange": "KuCoin",
   "found": 11,
-  "checked": "18.12.2026 20:20",
-  "note": "kucoin.com/announcement не прочитано (запит на доступ не підтверджено). GemPool GNOT у пошуку — завершився 26.09.2026, не додано. «AI і квантові обчислення» завершується 19.12 13:00 — сповіщення вже було."
+  "checked": "19.12.2026 08:19",
+  "note": "Прочитано kucoin.com/learn-and-earn: у розділі In Progress 7 курсів (GEN, PHELIX, STRN, AI/Quantum, PWT, Futures Blueprint, KuMining) — усі вже є в даних; нових немає. Анонси kucoin.com/announcement не прочитано."
  },
  {
   "exchange": "HTX",
   "found": 0,
-  "checked": "18.12.2026 20:20",
+  "checked": "19.12.2026 08:19",
   "note": "Сторінки анонсів не прочитано; активних записів немає."
  },
  {
   "exchange": "BingX",
   "found": 0,
-  "checked": "18.12.2026 20:20",
+  "checked": "19.12.2026 08:19",
   "note": "Сторінки анонсів не прочитано; активних записів немає."
  },
  {
   "exchange": "DeFi / екосистеми",
   "found": 0,
-  "checked": "18.12.2026 20:20",
-  "note": "Не скановано в цьому запуску. Видалено gate-kor-lp (завершено понад 14 днів тому). Нових записів і несповіщених завершень немає — пост у Telegram не публікувався."
+  "checked": "19.12.2026 08:19",
+  "note": "Не скановано в цьому запуску. Завершені: немає. Нових записів і несповіщених завершень протягом 24 год немає — пост у Telegram не публікувався."
  }
 ]
