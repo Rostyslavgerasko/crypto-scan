@@ -2,61 +2,61 @@
  {
   "exchange": "Binance",
   "found": 14,
-  "checked": "19.12.2026 15:20",
-  "note": "WebSearch: нових кампаній 2026 не знайдено (у пошуку лише архівні анонси грудня 2025). Сторінки анонсів напряму не прочитано."
+  "checked": "19.12.2026 20:15",
+  "note": "WebSearch: знайдені Christmas-анонси (Earn Christmas Special, Convert Christmas Exclusive, #OneUnstoppableCommunity) прочитано — усі архівні (грудень 2025), не додано. Сторінки списків анонсів напряму не прочитано."
  },
  {
   "exchange": "Bybit",
   "found": 5,
-  "checked": "19.12.2026 15:20",
-  "note": "WebSearch: нового немає; announcements.bybit.com не прочитано. Записи збережено."
+  "checked": "19.12.2026 20:15",
+  "note": "WebSearch: нового немає (лише Holiday Referral Rush — вже в списку); announcements.bybit.com не прочитано."
  },
  {
   "exchange": "OKX",
   "found": 3,
-  "checked": "19.12.2026 15:20",
-  "note": "Знайдено медіа-згадку (dev.ua, 27.11.2026) про Year Finale з пулом 3M USDT до 25.12.2026; офіційну сторінку okx.com/campaigns/yearend-trading-finale не прочитано (доступ відхилено) — не додано, бо немає точних умов і часу завершення."
+  "checked": "19.12.2026 20:15",
+  "note": "Нового не знайдено; сторінки latest-events не прочитано. Year Finale (3M USDT) — досі без офіційних умов, не додано."
  },
  {
   "exchange": "Bitget",
   "found": 5,
-  "checked": "19.12.2026 15:20",
-  "note": "Прочитано support-статтю 12560603903274: новий PoolX rSPCX → 20,000 USDT (16.12–30.12) — додано. Launchhub не прочитано."
+  "checked": "19.12.2026 20:15",
+  "note": "WebSearch: нових PoolX/CandyBomb не знайдено; launchhub не прочитано (JS). Записи збережено."
  },
  {
   "exchange": "Gate",
   "found": 8,
-  "checked": "19.12.2026 15:20",
-  "note": "gate.com/announcements не прочитано; знайдені в пошуку анонси HODLer Airdrop (VLX) — архівні (жовтень 2026)."
+  "checked": "19.12.2026 20:15",
+  "note": "WebSearch: нового немає (HODLer VLX — архів). gate.com/announcements не прочитано. Baola-челендж завершується 20.12 16:00 — опубліковано в «Скоро закінчуються»."
  },
  {
   "exchange": "MEXC",
   "found": 6,
-  "checked": "19.12.2026 15:20",
-  "note": "tag/airdrop-32 і kickstarter-33 не прочитано; нового в пошуку немає. STRN і GNOT завершуються 20.12 (вже опубліковано)."
+  "checked": "19.12.2026 20:15",
+  "note": "WebSearch: нового немає; tag/airdrop-32 не прочитано."
  },
  {
   "exchange": "KuCoin",
   "found": 10,
-  "checked": "19.12.2026 15:20",
-  "note": "learn-and-earn не прочитано. Learn & Earn «AI і квантові обчислення» завершився 19.12 13:00 — переведено в rejected."
+  "checked": "19.12.2026 20:15",
+  "note": "WebSearch: нових Learn & Earn не знайдено; сторінку learn-and-earn не прочитано."
  },
  {
   "exchange": "HTX",
   "found": 0,
-  "checked": "19.12.2026 15:20",
+  "checked": "19.12.2026 20:15",
   "note": "Сторінки анонсів не прочитано; активних записів немає."
  },
  {
   "exchange": "BingX",
   "found": 0,
-  "checked": "19.12.2026 15:20",
+  "checked": "19.12.2026 20:15",
   "note": "Сторінки анонсів не прочитано; активних записів немає."
  },
  {
   "exchange": "DeFi / екосистеми",
   "found": 0,
-  "checked": "19.12.2026 15:20",
+  "checked": "19.12.2026 20:15",
   "note": "Не скановано в цьому запуску."
  }
 ]

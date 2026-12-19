@@ -1320,7 +1320,8 @@
   "quiz_facts": [],
   "bucket": "active",
   "min_budget": "Free",
-  "budget_tier": "Free"
+  "budget_tier": "Free",
+  "ending_alerted": true
  },
  {
   "id": "mexc-strn",
