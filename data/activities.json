@@ -1,5 +1,36 @@
 [
  {
+  "id": "bybit-holiday-unwrap",
+  "bucket": "active",
+  "name": "Bybit The Great Holiday Unwrap — 80,000 USDT",
+  "platform": "Bybit",
+  "type": "Промо / розіграш",
+  "token": "USDT (нагороди), продукти Bybit Card / Pay / P2P / Fiat",
+  "about": "Святкова кампанія Bybit: вітальні бонуси для нових користувачів за перші фіат-, P2P-, Card- і Pay-операції та щотижневі lucky draw для наявних користувачів за активності в продуктах Bybit.",
+  "start_kyiv": "17.12.2026 12:00",
+  "end_kyiv": "29.01.2027 01:00",
+  "end_utc": "2027-01-28T23:00:00Z",
+  "steps": "1) Увійти в Bybit (KYC Lv.1). 2) Натиснути Register на сторінці кампанії. 3) Забрати завдання в Rewards Hub до виконання. 4) Нові: перша Bybit Pay-транзакція від 5 USDT (1 USDT), P2P від 50 USDT (купон 2 USDT), фіат від 100 USDT (5 USDT), Card від 10 USDT (2 USD). 5) Наявні: виконувати щотижневі активності, збирати квитки lucky draw. 6) Забрати нагороди вручну в Rewards Hub.",
+  "requirements": "KYC Lv.1; реєстрація в кампанії; інституційні користувачі й маркет-мейкери не допускаються. Вітальні бонуси — для нових користувачів.",
+  "pool": "80,000 USDT загалом; призи (iPhone, PS5, GTA 6, P2P-купони, fee savers, аірдропи, бонуси Card) за принципом «хто перший», фізичні призи виплачуються в USDT. Суми на учасника для lucky draw не вказано.",
+  "estimate": "Оцінка: нові користувачі — до 1+2+5+2 = 10 USDT вітальних бонусів (за умови всіх перших операцій); lucky draw — випадковий виграш, очікувана вигода невідома.",
+  "effort": "середні",
+  "score": 1,
+  "risks": "Нагороди обмежені («поки не закінчаться»); Bybit Card може бути недоступна для України; капітал при Pay/P2P/фіат-операціях витрачається або конвертується.",
+  "region": "неясно",
+  "region_note": "Виключено EEA; Україна в списку не згадана, але й прямо не підтверджена.",
+  "status": "✅ підтверджено",
+  "source": "Bybit Announcement",
+  "source_url": "https://announcements.bybit.com/en/article/the-great-holiday-unwrap-your-way-to-share-the-80-000-usdt-reward-pool--arte9b3923ed119/",
+  "updated": "2026-12-18",
+  "todo_short": "Зареєструватися й виконати перші операції",
+  "reward_short": "до 10 USDT + lucky draw",
+  "min_budget_usd": 5,
+  "min_budget": "вхід від $5",
+  "budget_tier": "вхід до $100",
+  "budget_note": "Найдешевше — перша Bybit Pay-транзакція від 5 USDT (нові користувачі, бонус 1 USDT); гроші витрачаються на покупку. Для lucky draw потрібні реальні операції в продуктах Bybit."
+ },
+ {
   "id": "bybit-usd1-hold",
   "bucket": "active",
   "name": "USD1 Hold & Earn — пул 500,000 USD1, до 8% APR",
@@ -2201,7 +2232,8 @@
    "BIP-360 (Pay-to-Merkle-Root, P2MR) прибирає один шлях витрат Taproot, але не додає постквантових підписів і ще не активований.",
    "Binance переносить холодні гаманці партіями на адреси, чиї публічні ключі ніколи не з'являлися в мережі; від користувачів дій не потрібно, Proof of Reserves оновлять.",
    "Binance запустив Post-Quantum Support Program з початковим зобов'язанням не менше US$10 млн."
-  ]
+  ],
+  "ending_alerted": true
  },
  {
   "id": "kucoin-strn-learn",

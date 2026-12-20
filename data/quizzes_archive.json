@@ -314,7 +314,8 @@
    "BIP-360 (Pay-to-Merkle-Root, P2MR) прибирає один шлях витрат Taproot, але не додає постквантових підписів і ще не активований.",
    "Binance переносить холодні гаманці партіями на адреси, чиї публічні ключі ніколи не з'являлися в мережі; від користувачів дій не потрібно, Proof of Reserves оновлять.",
    "Binance запустив Post-Quantum Support Program з початковим зобов'язанням не менше US$10 млн."
-  ]
+  ],
+  "ending_alerted": true
  },
  "kucoin-strn-learn": {
   "id": "kucoin-strn-learn",

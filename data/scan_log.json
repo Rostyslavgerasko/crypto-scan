@@ -2,61 +2,61 @@
  {
   "exchange": "Binance",
   "found": 14,
-  "checked": "19.12.2026 20:15",
-  "note": "WebSearch: знайдені Christmas-анонси (Earn Christmas Special, Convert Christmas Exclusive, #OneUnstoppableCommunity) прочитано — усі архівні (грудень 2025), не додано. Сторінки списків анонсів напряму не прочитано."
+  "checked": "20.12.2026 08:19",
+  "note": "WebSearch: нових активних кампаній не знайдено (VIP New Year Gifts — завершено 16.12, Україна виключена). Сторінки списків анонсів напряму не прочитано."
  },
  {
   "exchange": "Bybit",
-  "found": 5,
-  "checked": "19.12.2026 20:15",
-  "note": "WebSearch: нового немає (лише Holiday Referral Rush — вже в списку); announcements.bybit.com не прочитано."
+  "found": 6,
+  "checked": "20.12.2026 08:19",
+  "note": "WebSearch + анонс: додано The Great Holiday Unwrap (80,000 USDT, до 29.01.2027)."
  },
  {
   "exchange": "OKX",
   "found": 3,
-  "checked": "19.12.2026 20:15",
-  "note": "Нового не знайдено; сторінки latest-events не прочитано. Year Finale (3M USDT) — досі без офіційних умов, не додано."
+  "checked": "20.12.2026 08:19",
+  "note": "Нового не знайдено; сторінки latest-events не прочитано."
  },
  {
   "exchange": "Bitget",
   "found": 5,
-  "checked": "19.12.2026 20:15",
+  "checked": "20.12.2026 08:19",
   "note": "WebSearch: нових PoolX/CandyBomb не знайдено; launchhub не прочитано (JS). Записи збережено."
  },
  {
   "exchange": "Gate",
   "found": 8,
-  "checked": "19.12.2026 20:15",
-  "note": "WebSearch: нового немає (HODLer VLX — архів). gate.com/announcements не прочитано. Baola-челендж завершується 20.12 16:00 — опубліковано в «Скоро закінчуються»."
+  "checked": "20.12.2026 08:19",
+  "note": "WebSearch: нового немає; gate.com/announcements не прочитано."
  },
  {
   "exchange": "MEXC",
   "found": 6,
-  "checked": "19.12.2026 20:15",
+  "checked": "20.12.2026 08:19",
   "note": "WebSearch: нового немає; tag/airdrop-32 не прочитано."
  },
  {
   "exchange": "KuCoin",
   "found": 10,
-  "checked": "19.12.2026 20:15",
-  "note": "WebSearch: нових Learn & Earn не знайдено; сторінку learn-and-earn не прочитано."
+  "checked": "20.12.2026 08:19",
+  "note": "WebSearch: нових Learn & Earn не знайдено; сторінку learn-and-earn не прочитано (WebFetch: немає дозволу)."
  },
  {
   "exchange": "HTX",
   "found": 0,
-  "checked": "19.12.2026 20:15",
+  "checked": "20.12.2026 08:19",
   "note": "Сторінки анонсів не прочитано; активних записів немає."
  },
  {
   "exchange": "BingX",
   "found": 0,
-  "checked": "19.12.2026 20:15",
+  "checked": "20.12.2026 08:19",
   "note": "Сторінки анонсів не прочитано; активних записів немає."
  },
  {
   "exchange": "DeFi / екосистеми",
   "found": 0,
-  "checked": "19.12.2026 20:15",
+  "checked": "20.12.2026 08:19",
   "note": "Не скановано в цьому запуску."
  }
 ]
