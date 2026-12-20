@@ -2,61 +2,61 @@
  {
   "exchange": "Binance",
   "found": 14,
-  "checked": "20.12.2026 08:19",
-  "note": "WebSearch: нових активних кампаній не знайдено (VIP New Year Gifts — завершено 16.12, Україна виключена). Сторінки списків анонсів напряму не прочитано."
+  "checked": "20.12.2026 12:20",
+  "note": "WebSearch + перевірка анонсів: знайдені «Earn Christmas Special», «Convert Christmas Exclusive», «Square Level Up» — це кампанії 2025 року, не додано. Сторінки списків анонсів напряму не прочитано."
  },
  {
   "exchange": "Bybit",
   "found": 6,
-  "checked": "20.12.2026 08:19",
-  "note": "WebSearch + анонс: додано The Great Holiday Unwrap (80,000 USDT, до 29.01.2027)."
+  "checked": "20.12.2026 12:20",
+  "note": "WebSearch: нового не знайдено (результати — кампанії 2025 року). Записи збережено."
  },
  {
   "exchange": "OKX",
   "found": 3,
-  "checked": "20.12.2026 08:19",
-  "note": "Нового не знайдено; сторінки latest-events не прочитано."
+  "checked": "20.12.2026 12:20",
+  "note": "WebSearch: нового не знайдено; latest-events не прочитано."
  },
  {
   "exchange": "Bitget",
   "found": 5,
-  "checked": "20.12.2026 08:19",
-  "note": "WebSearch: нових PoolX/CandyBomb не знайдено; launchhub не прочитано (JS). Записи збережено."
+  "checked": "20.12.2026 12:20",
+  "note": "WebSearch: нових PoolX/CandyBomb/Launchpool не знайдено; launchhub не прочитано (JS). Записи збережено."
  },
  {
   "exchange": "Gate",
   "found": 8,
-  "checked": "20.12.2026 08:19",
-  "note": "WebSearch: нового немає; gate.com/announcements не прочитано."
+  "checked": "20.12.2026 12:20",
+  "note": "WebSearch: нових Launchpool не знайдено; gate.com/announcements не прочитано. Earn Rate-Up Fest і Convert Lucky Draw завершуються 21.12."
  },
  {
   "exchange": "MEXC",
-  "found": 6,
-  "checked": "20.12.2026 08:19",
-  "note": "WebSearch: нового немає; tag/airdrop-32 не прочитано."
+  "found": 4,
+  "checked": "20.12.2026 12:20",
+  "note": "Airdrop+ STRN і GNOT завершено 20.12 → rejected. Список Kickstarter прочитано частково: нових кампаній грудня 2026 не знайдено."
  },
  {
   "exchange": "KuCoin",
   "found": 10,
-  "checked": "20.12.2026 08:19",
-  "note": "WebSearch: нових Learn & Earn не знайдено; сторінку learn-and-earn не прочитано (WebFetch: немає дозволу)."
+  "checked": "20.12.2026 12:20",
+  "note": "WebSearch: нових Learn & Earn не знайдено; сторінку learn-and-earn не прочитано."
  },
  {
   "exchange": "HTX",
   "found": 0,
-  "checked": "20.12.2026 08:19",
+  "checked": "20.12.2026 12:20",
   "note": "Сторінки анонсів не прочитано; активних записів немає."
  },
  {
   "exchange": "BingX",
   "found": 0,
-  "checked": "20.12.2026 08:19",
+  "checked": "20.12.2026 12:20",
   "note": "Сторінки анонсів не прочитано; активних записів немає."
  },
  {
   "exchange": "DeFi / екосистеми",
   "found": 0,
-  "checked": "20.12.2026 08:19",
+  "checked": "20.12.2026 12:20",
   "note": "Не скановано в цьому запуску."
  }
 ]
