@@ -111,7 +111,7 @@ def page(title, desc, path, body, jsonld=None):
 {body}
 <div class="card">
 <h2>Нові квізи й безкоштовні акції — щодня</h2>
-<p class="muted">Crypto Scan обходить 9 бірж 4 рази на день і публікує в Telegram лише акції з офіційним анонсом: квізи, Launchpool, аірдропи. Без вкладень позначено окремо.</p>
+<p class="muted">Crypto Scan щодня обходить 9 бірж і публікує в Telegram лише акції з офіційним анонсом: квізи, Launchpool, аірдропи. Без вкладень позначено окремо.</p>
 <a class="tg" href="{TG}" target="_blank" rel="noopener">{TG_ICON}Telegram @cryptoscan_ua</a>
 </div>
 <footer>Підказки взято з навчальних матеріалів бірж і проєктів; відповіді, знайдені в неофіційних джерелах, позначено ⚠️. Біржа може змінити питання — читайте урок перед відповіддю. Ніколи не вводьте seed-фразу і не платіть, щоб «забрати» нагороду. Це інформація для самостійного рішення, а не фінансова порада.</footer>
@@ -198,7 +198,7 @@ def main():
         json.dump(archive, f, ensure_ascii=False, indent=1)
 
     os.makedirs(os.path.join(ROOT, "quiz"), exist_ok=True)
-    urls = ["/quiz/"]
+    urls = ["/", "/quiz/", "/quiz/bezkoshtovno.html"]
     quizzes = sorted(archive.values(), key=lambda q: q.get("end_utc", ""), reverse=True)
     active, ended = [], []
     for q in quizzes:
@@ -227,6 +227,33 @@ def main():
         f.write(page("Відповіді на квізи бірж — Binance, Bybit, KuCoin Learn & Earn | Crypto Scan",
                      "Відповіді й підказки до квізів Learn & Earn і Word of the Day на Binance, Bybit, KuCoin, OKX та інших біржах. Дедлайни, нагороди, доступність для України.",
                      "/quiz/", body))
+
+    # Сторінка «без вкладень»: усі активні Free-акції одним списком
+    free = [a for a in acts if a.get("bucket") == "active" and a.get("min_budget_usd") == 0
+            and "🚩" not in a.get("status", "") and a.get("region") != "ні"
+            and (parse_utc(a.get("end_utc")) or now) >= now]
+    free.sort(key=lambda a: a.get("end_utc") or "9999")
+    quiz_ids = {q["id"] for q in quizzes}
+    items = []
+    for a in free:
+        steps = "".join(f"<li>{esc(x)}</li>" for x in a.get("quick_steps") or [])
+        reg = a.get("region")
+        hint = f'<a href="/quiz/{slug(a["id"])}.html">Підказки до квізу</a> · ' if a["id"] in quiz_ids else ""
+        items.append(
+            f'<div class="card"><div class="pills"><span class="pill on">До {esc(a.get("end_kyiv") or "невідомо")}</span>'
+            f'<span class="pill">{esc(a.get("platform"))}</span>'
+            f'<span class="pill {"on" if reg == "так" else "warn"}">Україна: {esc(reg or "неясно")}</span></div>'
+            f'<h3>{esc(a.get("name"))}</h3><p class="muted">{esc(a.get("reward_short") or a.get("pool"))}</p>'
+            + (f"<ol>{steps}</ol>" if steps else "")
+            + f'<p class="small">{hint}<a href="{esc(a.get("source_url"))}" target="_blank" rel="noopener">Офіційний анонс</a></p></div>')
+    fbody = ('<h1>Крипта без вкладень: активні акції бірж</h1>'
+             '<p>Аірдропи, квізи Learn &amp; Earn і завдання криптобірж, у яких можна взяти участь без депозиту. '
+             'Час — за Києвом. Нагороди зазвичай невеликі, а пул часто діє за принципом «хто перший».</p>'
+             '<div class="list">' + ("".join(items) or '<p class="muted">Зараз активних акцій без вкладень немає.</p>') + "</div>")
+    with open(os.path.join(ROOT, "quiz", "bezkoshtovno.html"), "w", encoding="utf-8") as f:
+        f.write(page("Безкоштовна крипта без вкладень: аірдропи й акції бірж для України | Crypto Scan",
+                     "Активні аірдропи, квізи й завдання криптобірж без депозиту: кроки, дедлайни за Києвом, доступність для України, офіційні анонси.",
+                     "/quiz/bezkoshtovno.html", fbody))
 
     today = now.date().isoformat()
     sm = "".join(f"<url><loc>{SITE}{u}</loc><lastmod>{today}</lastmod></url>" for u in urls)
