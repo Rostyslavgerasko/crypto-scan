@@ -365,7 +365,8 @@
    "Лінійка продуктів: USDat, sUSDat, srUSDat і jrUSDat (старший і молодший транші) та STRN.",
    "STRN — токен управління й утиліти: голосування, стейкінг, знижки на комісії, стимули екосистеми (Gate Learn з посиланням на CoinMarketCap).",
    "За сторінкою KuCoin, екосистема Saturn працює в Ethereum, BNB Chain, Monad і X Layer."
-  ]
+  ],
+  "ending_alerted": true
  },
  "kucoin-quantum-learn": {
   "id": "kucoin-quantum-learn",
@@ -612,6 +613,51 @@
    "NEA — токен проєкту NewEra; спот-торгівля на KuCoin відкрилася 23.12.2026 о 09:00 UTC (анонс KuCoin).",
    "Learn & Earn NEA триває з 24.12.2026 08:00 до 07.01.2027 08:00 UTC; пул 6,000,000 NEA, «хто перший».",
    "Загальна лістингова кампанія — 27,000,000 NEA (Lucky Draw 4M, Trading Carnival 17M, Learn & Earn 6M)."
+  ]
+ },
+ "kucoin-power-learn": {
+  "id": "kucoin-power-learn",
+  "bucket": "active",
+  "name": "KuCoin Learn & Earn — Power Protocol (POWER), 88,000 POWER",
+  "platform": "KuCoin",
+  "type": "Квіз / Learn & Earn",
+  "token": "POWER (Power Protocol)",
+  "about": "Learn & Earn у межах лістингової кампанії Power Protocol (POWER) на KuCoin: навчальний матеріал, квіз і завдання; нагорода в POWER за принципом «хто перший».",
+  "start_kyiv": "22.12.2026 10:00",
+  "end_kyiv": "05.01.2027 10:00",
+  "end_utc": "2027-01-05T08:00:00Z",
+  "steps": "1) Увійти в KuCoin (повний KYC). 2) Відкрити Learn & Earn і знайти урок Power Protocol (POWER). 3) Пройти навчання, квіз і вказані завдання. 4) Нагорода — поки не вичерпано пул.",
+  "requirements": "Повний KYC; без субакаунтів, маркет-мейкерів та інституційних акаунтів.",
+  "pool": "88,000 POWER, «хто перший»; розмір нагороди на користувача в анонсі не вказано.",
+  "estimate": "Оцінка: невідомо — розмір нагороди на користувача не опубліковано; швидкі учасники отримують фіксовану частку POWER.",
+  "effort": "низькі",
+  "score": 2,
+  "risks": "Пул вичерпується за принципом «хто перший»; новий волатильний токен; «designated tasks» можуть вимагати торгівлі; в анонсі сторінка уроку позначена «coming soon».",
+  "region": "неясно",
+  "region_note": "В анонсі регіональних обмежень не перелічено.",
+  "status": "✅ підтверджено",
+  "source": "KuCoin Announcement",
+  "source_url": "https://www.kucoin.com/announcement/en-power-protocol-power-listing-campaign-368000-power-giveaway",
+  "updated": "2026-12-18",
+  "todo_short": "Пройти навчання й квіз POWER",
+  "reward_short": "частка 88,000 POWER",
+  "min_budget_usd": 0,
+  "min_budget": "Free",
+  "budget_tier": "Free",
+  "budget_note": "Навчання й квіз — без вкладень. Якщо «designated tasks» включатимуть торгівлю, з'являться витрати на комісії.",
+  "quick_link": "https://www.kucoin.com/learn-and-earn",
+  "quick_label": "Відкрити KuCoin Learn & Earn",
+  "quick_steps": [
+   "Увійдіть у KuCoin з повним KYC.",
+   "Відкрийте розділ Learn & Earn і знайдіть урок Power Protocol (POWER).",
+   "Пройдіть навчання і квіз, виконайте вказані завдання.",
+   "Пул 88,000 POWER роздається «хто перший»; дедлайн — 05.01 10:00 (Київ)."
+  ],
+  "quiz_facts": [
+   "POWER — токен Power Protocol; спот-торгівля на KuCoin відкрилася 18.12.2026 о 10:00 UTC (анонс KuCoin).",
+   "Офіційний сайт проєкту — powerprotocol.xyz (посилання з анонсу KuCoin).",
+   "Learn & Earn POWER триває з 22.12.2026 08:00 до 05.01.2027 08:00 UTC; пул 88,000 POWER, «хто перший».",
+   "Уся лістингова кампанія — 368,000 POWER (Lucky Draw 55,000, Trading Carnival 225,000, Learn & Earn 88,000)."
   ]
  }
 }

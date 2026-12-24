@@ -1,62 +1,62 @@
 [
  {
   "exchange": "Binance",
-  "found": 11,
-  "checked": "23.12.2026 12:18",
-  "note": "Прочитано 1 сторінку (анонс WOTD «Multi-Asset Diversification» — нове). Решту знайдено лише через WebSearch; завершені переведено в rejected, інші збережено без повторного читання."
+  "found": 10,
+  "checked": "24.12.2026 12:25",
+  "note": "Лише WebSearch (2 запити): нових анонсів не знайдено. Treats Futures завершено (24.12 01:59); STRN Alpha закінчується сьогодні. Інші записи збережено без повторного читання."
  },
  {
   "exchange": "Bybit",
   "found": 7,
-  "checked": "23.12.2026 12:18",
-  "note": "Прочитано 2 сторінки: RLUSD Hold & Earn Phase 6 (нове), Pieces of 8 (завершено 10.12 — не додано). Інші активні записи підтверджено лише в результатах WebSearch."
+  "checked": "24.12.2026 12:25",
+  "note": "Лише WebSearch: у результатах ті самі анонси (Holiday Unwrap, Turns 8, RLUSD Phase 6, 2026 Recap). Сторінки не читалися."
  },
  {
   "exchange": "OKX",
   "found": 3,
-  "checked": "23.12.2026 12:18",
-  "note": "Лише WebSearch (Outcomes December ще в результатах); сторінки не читалися, нових активностей не знайдено."
+  "checked": "24.12.2026 12:25",
+  "note": "Лише WebSearch: Outcomes December ще в результатах; нових активностей не знайдено."
  },
  {
   "exchange": "Bitget",
   "found": 3,
-  "checked": "23.12.2026 12:18",
-  "note": "Прочитано 1 сторінку (PoolX Winter Carnival Phase 3 — минулого року, не додано). Нових активностей не знайдено; записи збережено без повторної перевірки."
+  "checked": "24.12.2026 12:25",
+  "note": "Лише WebSearch: у результатах тільки старі CandyBomb/PoolX; нових активностей не знайдено, записи збережено без повторної перевірки."
  },
  {
   "exchange": "Gate",
   "found": 6,
-  "checked": "23.12.2026 12:18",
-  "note": "Прочитано 1 сторінку: CandyDrop #197 × GEN (нове)."
+  "checked": "24.12.2026 12:25",
+  "note": "Лише WebSearch: CandyDrop #197 ще в результатах; Launchpool XAUT закінчується 24.12 14:00."
  },
  {
   "exchange": "MEXC",
   "found": 6,
-  "checked": "23.12.2026 12:18",
-  "note": "Прочитано 6 сторінок: список Ongoing Events, Airdrop+ XTEN Party, Prediction Markets Christmas Carnival, Christmas Countdown Party (нові), дві завершені сторінки Airdrop (XTEN, ETH). TCG Chase не додано — лише для нових користувачів окремих регіонів."
+  "checked": "24.12.2026 12:25",
+  "note": "Прочитано 6 сторінок: список Airdrop+ і анонс PREDICT (подія 23.12–02.01 — запис відновлено з виправленими датами), 4 старі анонси (Dropee, RAX, Infinex, Review & Win) — завершені, не додано. CT Launchpool завершено."
  },
  {
   "exchange": "KuCoin",
-  "found": 8,
-  "checked": "23.12.2026 12:18",
-  "note": "Прочитано 1 анонс: NewEra (NEA) Listing Campaign + Learn & Earn (нові). Сторінку Predictions Crypto Hunter Challenge не вдалося прочитати (помилка клієнта)."
+  "found": 9,
+  "checked": "24.12.2026 12:25",
+  "note": "Прочитано 2 сторінки: Power Protocol (POWER) Listing Campaign + Learn & Earn (нові). PHELIX Listing завершено."
  },
  {
   "exchange": "HTX",
   "found": 0,
-  "checked": "23.12.2026 12:18",
-  "note": "Сторінку Convert Winter Campaign (support/105049139957811) не прочитано — порожня (JS). HTX Year-End Carnival TRON — 2025 рік, не додано."
+  "checked": "24.12.2026 12:25",
+  "note": "Не перевірялося в цьому запуску (обмежений обсяг пошуку); нових записів немає."
  },
  {
   "exchange": "BingX",
   "found": 0,
-  "checked": "23.12.2026 12:18",
-  "note": "Прочитано 2 сторінки: 8th Anniversary (завершено 02.06.2026), Christmas2026 — лише оболонка без дат і правил (JS), не додано."
+  "checked": "24.12.2026 12:25",
+  "note": "Не перевірялося в цьому запуску; нових записів немає."
  },
  {
   "exchange": "DeFi / екосистеми",
   "found": 0,
-  "checked": "23.12.2026 12:18",
-  "note": "Лише WebSearch: за медіа (рівень 3), Galxe закрив квести (клейм до 15.12.2026). Нових підтверджених кампаній не додано."
+  "checked": "24.12.2026 12:25",
+  "note": "Не перевірялося в цьому запуску; нових підтверджених кампаній не додано."
  }
 ]
