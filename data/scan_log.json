@@ -2,61 +2,61 @@
  {
   "exchange": "Binance",
   "found": 9,
-  "checked": "26.12.2026 12:25",
-  "note": "WebSearch (2 запити) + прочитано 2 анонси: New Year VIP Gifts (завершено 16.12, Україна виключена) і bStocks Convert Recurring (завершено 23.12) — не додано. WOTD «Multi-Asset Diversification» триває; новий WOTD поки не знайдено."
+  "checked": "27.12.2026 12:40",
+  "note": "WebSearch (3 запити) + прочитано 2 анонси: WOTD «Multi-Asset Diversification» (закінчується 28.12 01:59, EEA виключено) і bStocks Convert (завершено 23.12, не додано). Нового WOTD чи HODLer Airdrops не знайдено."
  },
  {
   "exchange": "Bybit",
   "found": 7,
-  "checked": "26.12.2026 12:25",
-  "note": "Лише WebSearch: нових активностей не знайдено (SuperGiveaway2026 і Pieces of 8 — старі). Записи збережено."
+  "checked": "27.12.2026 12:40",
+  "note": "WebSearch + прочитано список анонсів і «Pieces of 8» (завершено 10.12). Нових кампаній за 22–27.12 немає; записи збережено."
  },
  {
   "exchange": "OKX",
   "found": 3,
-  "checked": "26.12.2026 12:25",
-  "note": "Лише WebSearch: ті самі Outcomes December та Flash Earn; сторінки не читалися."
+  "checked": "27.12.2026 12:40",
+  "note": "WebSearch + прочитано сторінку Outcomes December Challenge (до 01.01.2027) — без змін. Нових кампаній не знайдено."
  },
  {
   "exchange": "Bitget",
   "found": 3,
-  "checked": "26.12.2026 12:25",
-  "note": "Лише WebSearch: у результатах тільки старі CandyBomb/PoolX; launchhub не читався, записи збережено без повторної перевірки."
+  "checked": "27.12.2026 12:40",
+  "note": "Лише WebSearch (2 запити): у результатах старі Launchpool/CandyBomb (Canton CC — квітень 2026). launchhub не читався, записи збережено без повторної перевірки."
  },
  {
   "exchange": "Gate",
-  "found": 5,
-  "checked": "26.12.2026 12:25",
-  "note": "Лише WebSearch: CandyDrop #197 ще в результатах; нових кампаній не знайдено."
+  "found": 6,
+  "checked": "27.12.2026 12:40",
+  "note": "WebSearch (2 запити) + прочитано 3 анонси: додано Prediction Markets NBA Challenge (55,000 USDT). VIP Holiday Upgrade (лише VIP 5, обороти від 2.5M) і Annual Statement (розіграш без дат) не додано."
  },
  {
   "exchange": "MEXC",
   "found": 6,
-  "checked": "26.12.2026 12:25",
-  "note": "Лише WebSearch: нових Airdrop+/Launchpool не знайдено; записи збережено."
+  "checked": "27.12.2026 12:40",
+  "note": "WebSearch + прочитано сторінку Ongoing Events (частково): нових подій за 24–27.12 немає; записи збережено."
  },
  {
   "exchange": "KuCoin",
   "found": 7,
-  "checked": "26.12.2026 12:25",
-  "note": "Лише WebSearch: нових Learn & Earn/Listing Campaign не знайдено; записи збережено."
+  "checked": "27.12.2026 12:40",
+  "note": "WebSearch + прочитано Learn & Earn: In Progress — POWER, GEN, PHELIX, Futures Blueprint. Курсу NEA у списку немає — запис залишено з позначкою «не вдалося повторно перевірити»."
  },
  {
   "exchange": "HTX",
   "found": 0,
-  "checked": "26.12.2026 12:25",
-  "note": "WebSearch: релевантних поточних кампаній HTX не знайдено."
+  "checked": "27.12.2026 12:40",
+  "note": "WebSearch: Year-End Carnival 200,000 USDT — кампанія 2025 року (завершено); сторінка Convert Winter Campaign порожня (JS), не прочитано. Активностей не додано."
  },
  {
   "exchange": "BingX",
   "found": 1,
-  "checked": "26.12.2026 12:25",
-  "note": "WebSearch + прочитано 2 сторінки (support-стаття і блог): додано Christmas Wish Festival ($10M, до 05.01.2027) з безкоштовною частиною."
+  "checked": "27.12.2026 12:40",
+  "note": "Лише WebSearch: Christmas Wish Festival ($10M) триває; нових кампаній не знайдено."
  },
  {
   "exchange": "DeFi / екосистеми",
   "found": 0,
-  "checked": "26.12.2026 12:25",
-  "note": "WebSearch по Galxe/Layer3: лише старі статті й агрегатори без підтверджених поточних кампаній; нічого не додано."
+  "checked": "27.12.2026 12:40",
+  "note": "WebSearch: Galxe закрив Quest/ID/Passport (15.12); нових перевірених DeFi-кампаній без депозиту не знайдено."
  }
 ]
