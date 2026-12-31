@@ -1,62 +1,62 @@
 [
  {
   "exchange": "Binance",
-  "found": 12,
-  "checked": "30.12.2026 12:21",
-  "note": "WebSearch (4 запити) + прочитано 3 сторінки: додано Alpha UAI Trading Competition (5M UAI, до 12.01 15:00). New Year VIP Gifts — Україна виключена, не додано; WOTD «DeFAI» — архів 2025. Анонс «Trade Futures & Win This December (200 BNB)» і Alpha Capricorn (APR) не прочитано (немає дозволу на адресу)."
+  "found": 10,
+  "checked": "31.12.2026 12:30",
+  "note": "WebSearch (2 запити) + прочитано 1 сторінку: додано New Year Festival «Light Up 2027» (3M USDC, до 27.01 01:59; Free-частина — 1 бал за Year in Review). Завершено: USDC Futures APR, Yield Arena 16.12, BALLER SQUAD S1."
  },
  {
   "exchange": "Bybit",
   "found": 7,
-  "checked": "30.12.2026 12:21",
-  "note": "Лише WebSearch: нових кампаній у результатах немає (MENA-ексклюзиви не для України). Записи збережено."
+  "checked": "31.12.2026 12:30",
+  "note": "WebSearch (1 запит); сторінка newyearbonus через WebFetch показала лише головну (JS) — не прочитано. VIP New Year Trading Boost у результатах — старий (січень 2026). Нових записів немає."
  },
  {
   "exchange": "OKX",
   "found": 3,
-  "checked": "30.12.2026 12:21",
-  "note": "Лише WebSearch: нових кампаній для України не знайдено (OKX Europe Deposit Bonus — лише EEA, Africa P2P — регіональна). Сторінки не читались."
+  "checked": "31.12.2026 12:30",
+  "note": "WebSearch (1 запит) + прочитано 1 сторінку: new-year-referral — кампанія 2024–2025, завершена, не додано. Нових записів немає."
  },
  {
   "exchange": "Bitget",
-  "found": 3,
-  "checked": "30.12.2026 12:21",
-  "note": "Лише WebSearch: у результатах старі CandyBomb/Launchpool. Сторінки не читались — активні записи залишено з позначкою «Не вдалося повторно перевірити 30.12.2026»."
+  "found": 1,
+  "checked": "31.12.2026 12:30",
+  "note": "Лише WebSearch: у результатах старі CandyBomb/Launchpool, сторінки не читались. Super Earn (продовжено) і PoolX rSPCX завершено за датами; Santa's Party — позначка «Не вдалося повторно перевірити 31.12.2026»."
  },
  {
   "exchange": "Gate",
   "found": 5,
-  "checked": "30.12.2026 12:21",
+  "checked": "31.12.2026 12:30",
   "note": "Лише WebSearch: нових кампаній не знайдено (CandyDrop #197 GEN триває). Сторінки не читались."
  },
  {
   "exchange": "MEXC",
   "found": 7,
-  "checked": "30.12.2026 12:21",
-  "note": "Прочитано Latest Events (ongoing, кеш 30.12 08:07 UTC): нових подій з датами за 28–30.12 крім VVIP BTC Launchpool (вже є) не знайдено."
+  "checked": "31.12.2026 12:30",
+  "note": "Прочитано Latest Events (ongoing, кеш 31.12 00:58 UTC) і 2 анонси: додано TCG Chase (NFT-призи, до 13.01 12:00). «View Your 2026 MEXC Journey» ($66,666) — дат завершення в анонсі немає, не додано. XTEN Party завершено."
  },
  {
   "exchange": "KuCoin",
-  "found": 5,
-  "checked": "30.12.2026 12:21",
-  "note": "Прочитано Learn & Earn (кеш 30.12 04:48 UTC) і новину GAIB (завершено). In Progress: NEA, POWER, GEN, Futures Blueprint — NEA знову в списку, позначку знято. NEA Listing Campaign завершено (30.12 11:00)."
+  "found": 4,
+  "checked": "31.12.2026 12:30",
+  "note": "Прочитано Learn & Earn (кеш 30.12 04:48 UTC, лише стор. 1): In Progress NEA, POWER, GEN, Futures Blueprint. GEN Learn & Earn переведено в завершені за датою анонсу (31.12 10:00 Київ)."
  },
  {
   "exchange": "HTX",
   "found": 0,
-  "checked": "30.12.2026 12:21",
-  "note": "Лише WebSearch: знайдено Year-End Carnival 200,000 USDT (TRON) і Convert Winter Campaign — дат у фрагментах немає, сторінки не прочитано, не додано."
+  "checked": "31.12.2026 12:30",
+  "note": "WebSearch (1 запит) + сторінка Latest Activities — порожня (0 символів), не прочитано. Нових записів немає."
  },
  {
   "exchange": "BingX",
   "found": 1,
-  "checked": "30.12.2026 12:21",
-  "note": "Лише WebSearch: Christmas Wish Festival ($10M) триває; New Year Lucky Draw / New Year Rewards for New Users — без дат у фрагментах, не додано."
+  "checked": "31.12.2026 12:30",
+  "note": "Лише WebSearch: Christmas Wish Festival ($10M) триває; New Year Rewards for New Users — без дат, не додано."
  },
  {
   "exchange": "DeFi / екосистеми",
   "found": 0,
-  "checked": "30.12.2026 12:21",
-  "note": "Окремих пошуків Galxe/Layer3 цього разу не проводилось; нових записів немає."
+  "checked": "31.12.2026 12:30",
+  "note": "WebSearch (1 запит Galxe/Layer3): у результатах лише агрегатори й Telegram-канали без офіційних підтверджень; нових записів немає."
  }
 ]
