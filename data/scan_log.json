@@ -58,5 +58,11 @@
   "found": 0,
   "checked": "01.01.2027 12:25",
   "note": "У цьому запуску окремих запитів не робилось (попередні запуски не дали офіційних підтверджень). Нових записів немає."
+ },
+ {
+  "exchange": "Telegram",
+  "found": 4,
+  "checked": "01.01.2027 12:25",
+  "note": "Пост опубліковано (message_id 66): 3 нові (MEXC Comeback — Free, TradFi Flip Fest, Airdrop+ Magma) і 1 «скоро закінчується» (Airdrop+ Predict.fun)."
  }
 ]
