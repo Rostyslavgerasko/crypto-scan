@@ -1,68 +1,62 @@
 [
  {
   "exchange": "Binance",
-  "found": 10,
-  "checked": "31.12.2026 12:30",
-  "note": "WebSearch (2 запити) + прочитано 1 сторінку: додано New Year Festival «Light Up 2027» (3M USDC, до 27.01 01:59; Free-частина — 1 бал за Year in Review). Завершено: USDC Futures APR, Yield Arena 16.12, BALLER SQUAD S1."
+  "found": 6,
+  "checked": "01.01.2027 12:25",
+  "note": "WebSearch (1 запит) + прочитано 3 сторінки: Spot Trading Tournament S17 — завершено 23.12 (не додано); Referral Quest — лише для Південної Азії (не додано); WOTD Year in Review підтверджено (до 04.01 01:59). Завершено: Year in Review Story, Hold USD1, December Referral, Year-End фіат."
  },
  {
   "exchange": "Bybit",
-  "found": 7,
-  "checked": "31.12.2026 12:30",
-  "note": "WebSearch (1 запит); сторінка newyearbonus через WebFetch показала лише головну (JS) — не прочитано. VIP New Year Trading Boost у результатах — старий (січень 2026). Нових записів немає."
+  "found": 6,
+  "checked": "01.01.2027 12:25",
+  "note": "WebSearch (1 запит) + прочитано 3 анонси: STABLE/USD1 Token Splash і TradFi Perps 5 USDT — старі, завершені (не додано). Stock Buzz AI Season — завершено 31.12."
  },
  {
   "exchange": "OKX",
-  "found": 3,
-  "checked": "31.12.2026 12:30",
-  "note": "WebSearch (1 запит) + прочитано 1 сторінку: new-year-referral — кампанія 2024–2025, завершена, не додано. Нових записів немає."
+  "found": 2,
+  "checked": "01.01.2027 12:25",
+  "note": "WebSearch (1 запит), сторінки не читались: нових підтверджених кампаній не знайдено. Outcomes December — завершено 01.01 03:00."
  },
  {
   "exchange": "Bitget",
-  "found": 1,
-  "checked": "31.12.2026 12:30",
-  "note": "Лише WebSearch: у результатах старі CandyBomb/Launchpool, сторінки не читались. Super Earn (продовжено) і PoolX rSPCX завершено за датами; Santa's Party — позначка «Не вдалося повторно перевірити 31.12.2026»."
+  "found": 0,
+  "checked": "01.01.2027 12:25",
+  "note": "WebSearch (1 запит) + сторінка PoolX (events/poolx) — «Ongoing (0)» (JS), не прочитано. Santa's Party — завершено 31.12."
  },
  {
   "exchange": "Gate",
-  "found": 5,
-  "checked": "31.12.2026 12:30",
-  "note": "Лише WebSearch: нових кампаній не знайдено (CandyDrop #197 GEN триває). Сторінки не читались."
+  "found": 4,
+  "checked": "01.01.2027 12:25",
+  "note": "WebSearch (1 запит) + сторінка CandyDrop — JS-оболонка з кешу 25.10.2026, не прочитано. Нових записів немає; Square New Creator — завершено 31.12."
  },
  {
   "exchange": "MEXC",
-  "found": 7,
-  "checked": "31.12.2026 12:30",
-  "note": "Прочитано Latest Events (ongoing, кеш 31.12 00:58 UTC) і 2 анонси: додано TCG Chase (NFT-призи, до 13.01 12:00). «View Your 2026 MEXC Journey» ($66,666) — дат завершення в анонсі немає, не додано. XTEN Party завершено."
+  "found": 9,
+  "checked": "01.01.2027 12:25",
+  "note": "Прочитано Latest Events (ongoing, кеш 01.01 08:07 UTC) і 3 анонси: додано Airdrop+ Magma Finance (до 05.01 12:00), $1M TradFi Flip Fest (до 24.01 17:00), Invite Friends to Return (до 15.01). Сторінка Launchpool — застарілий кеш. Daily Combo — завершено 31.12."
  },
  {
   "exchange": "KuCoin",
-  "found": 4,
-  "checked": "31.12.2026 12:30",
-  "note": "Прочитано Learn & Earn (кеш 30.12 04:48 UTC, лише стор. 1): In Progress NEA, POWER, GEN, Futures Blueprint. GEN Learn & Earn переведено в завершені за датою анонсу (31.12 10:00 Київ)."
+  "found": 3,
+  "checked": "01.01.2027 12:25",
+  "note": "WebSearch (2 запити) + 1 статтю Learn & Earn (без списку курсів); сторінку kucoin.com/learn-and-earn не прочитано. Нових записів немає; PROOF Holiday — завершено 01.01."
  },
  {
   "exchange": "HTX",
   "found": 0,
-  "checked": "31.12.2026 12:30",
-  "note": "WebSearch (1 запит) + сторінка Latest Activities — порожня (0 символів), не прочитано. Нових записів немає."
+  "checked": "01.01.2027 12:25",
+  "note": "WebSearch (1 запит): у результатах лише старі кампанії; сторінки не читались. Нових записів немає."
  },
  {
   "exchange": "BingX",
   "found": 1,
-  "checked": "31.12.2026 12:30",
-  "note": "Лише WebSearch: Christmas Wish Festival ($10M) триває; New Year Rewards for New Users — без дат, не додано."
+  "checked": "01.01.2027 12:25",
+  "note": "WebSearch (1 запит): Christmas Wish Festival триває (до 05.01); нових кампаній з датами не знайдено. Сторінки не читались."
  },
  {
   "exchange": "DeFi / екосистеми",
   "found": 0,
-  "checked": "31.12.2026 12:30",
-  "note": "WebSearch (1 запит Galxe/Layer3): у результатах лише агрегатори й Telegram-канали без офіційних підтверджень; нових записів немає."
- },
- {
-  "exchange": "Telegram",
-  "found": 0,
-  "checked": "31.12.2026 12:30",
-  "note": "Пост опубліковано (message_id 65), але з помилкою форматування: у 4 пунктах «Скоро закінчуються» (Gate, Bybit, Bitget, Binance Year in Review) і в рядку «Реєстрація з бонусом» замість посилань потрапили заглушки — показуються як текст без посилань; посилання на MEXC Daily Combo вказує на неправильну адресу (правильна: https://www.mexc.com/announcements/article/daily-combo-prediction-challenge-17827791540276). Zapier не має дії редагування/видалення — пост варто виправити або видалити вручну. Повторно не публікувалось, щоб не дублювати."
+  "checked": "01.01.2027 12:25",
+  "note": "У цьому запуску окремих запитів не робилось (попередні запуски не дали офіційних підтверджень). Нових записів немає."
  }
 ]
