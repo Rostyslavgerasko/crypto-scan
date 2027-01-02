@@ -2,67 +2,61 @@
  {
   "exchange": "Binance",
   "found": 6,
-  "checked": "01.01.2027 12:25",
-  "note": "WebSearch (1 запит) + прочитано 3 сторінки: Spot Trading Tournament S17 — завершено 23.12 (не додано); Referral Quest — лише для Південної Азії (не додано); WOTD Year in Review підтверджено (до 04.01 01:59). Завершено: Year in Review Story, Hold USD1, December Referral, Year-End фіат."
+  "checked": "02.01.2027 12:30",
+  "note": "WebSearch (1 запит), сторінки не читались: нових кампаній не знайдено; New Year Festival, WOTD Year in Review, Digital Marketplace тривають."
  },
  {
   "exchange": "Bybit",
   "found": 6,
-  "checked": "01.01.2027 12:25",
-  "note": "WebSearch (1 запит) + прочитано 3 анонси: STABLE/USD1 Token Splash і TradFi Perps 5 USDT — старі, завершені (не додано). Stock Buzz AI Season — завершено 31.12."
+  "checked": "02.01.2027 12:30",
+  "note": "WebSearch (1 запит) + прочитано 3 анонси: Make Your Move — завершено 20.10.2026; Fiat Welcome Offer — без дат (не додано); ByX Creator — без дати завершення, EEA виключено (не додано)."
  },
  {
   "exchange": "OKX",
-  "found": 2,
-  "checked": "01.01.2027 12:25",
-  "note": "WebSearch (1 запит), сторінки не читались: нових підтверджених кампаній не знайдено. Outcomes December — завершено 01.01 03:00."
+  "found": 3,
+  "checked": "02.01.2027 12:30",
+  "note": "WebSearch (1 запит) + прочитано 1 анонс: додано Outcomes January Campaign (350,000 USDT, до 01.02 06:00)."
  },
  {
   "exchange": "Bitget",
   "found": 0,
-  "checked": "01.01.2027 12:25",
-  "note": "WebSearch (1 запит) + сторінка PoolX (events/poolx) — «Ongoing (0)» (JS), не прочитано. Santa's Party — завершено 31.12."
+  "checked": "02.01.2027 12:30",
+  "note": "WebSearch (1 запит): у результатах лише старі PoolX/CandyBomb; сторінки не читались. Нових записів немає."
  },
  {
   "exchange": "Gate",
   "found": 4,
-  "checked": "01.01.2027 12:25",
-  "note": "WebSearch (1 запит) + сторінка CandyDrop — JS-оболонка з кешу 25.10.2026, не прочитано. Нових записів немає; Square New Creator — завершено 31.12."
+  "checked": "02.01.2027 12:30",
+  "note": "WebSearch (1 запит): нових анонсів не знайдено; сторінки CandyDrop/Launchpool не читались."
  },
  {
   "exchange": "MEXC",
-  "found": 9,
-  "checked": "01.01.2027 12:25",
-  "note": "Прочитано Latest Events (ongoing, кеш 01.01 08:07 UTC) і 3 анонси: додано Airdrop+ Magma Finance (до 05.01 12:00), $1M TradFi Flip Fest (до 24.01 17:00), Invite Friends to Return (до 15.01). Сторінка Launchpool — застарілий кеш. Daily Combo — завершено 31.12."
+  "found": 8,
+  "checked": "02.01.2027 12:30",
+  "note": "WebSearch (2 запити) + прочитано Latest Events (кеш 01.01) і 2 сторінки: Airdrop+ Predict.fun — завершено 02.01 12:00; Extended (XTEN) — завершено; «2026 MEXC Journey» ($66,666) — дати події не вказано (не додано)."
  },
  {
   "exchange": "KuCoin",
   "found": 3,
-  "checked": "01.01.2027 12:25",
-  "note": "WebSearch (2 запити) + 1 статтю Learn & Earn (без списку курсів); сторінку kucoin.com/learn-and-earn не прочитано. Нових записів немає; PROOF Holiday — завершено 01.01."
+  "checked": "02.01.2027 12:30",
+  "note": "WebSearch (2 запити) + прочитано kucoin.com/learn-and-earn (кеш 01.01, 1-ша сторінка): NEA, POWER, Futures Blueprint — «In Progress»; OCN — «скоро», дат і анонсу немає (не додано)."
  },
  {
   "exchange": "HTX",
   "found": 0,
-  "checked": "01.01.2027 12:25",
-  "note": "WebSearch (1 запит): у результатах лише старі кампанії; сторінки не читались. Нових записів немає."
+  "checked": "02.01.2027 12:30",
+  "note": "WebSearch (1 спільний з BingX запит): кампаній HTX у результатах немає; сторінки не читались."
  },
  {
   "exchange": "BingX",
   "found": 1,
-  "checked": "01.01.2027 12:25",
+  "checked": "02.01.2027 12:30",
   "note": "WebSearch (1 запит): Christmas Wish Festival триває (до 05.01); нових кампаній з датами не знайдено. Сторінки не читались."
  },
  {
   "exchange": "DeFi / екосистеми",
   "found": 0,
-  "checked": "01.01.2027 12:25",
-  "note": "У цьому запуску окремих запитів не робилось (попередні запуски не дали офіційних підтверджень). Нових записів немає."
- },
- {
-  "exchange": "Telegram",
-  "found": 4,
-  "checked": "01.01.2027 12:25",
-  "note": "Пост опубліковано (message_id 66): 3 нові (MEXC Comeback — Free, TradFi Flip Fest, Airdrop+ Magma) і 1 «скоро закінчується» (Airdrop+ Predict.fun)."
+  "checked": "02.01.2027 12:30",
+  "note": "Окремого пошуку цього запуску не було; нових записів немає."
  }
 ]
